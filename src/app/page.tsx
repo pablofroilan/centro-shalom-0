@@ -1,7 +1,6 @@
-export default function Home() {
-  return (
-    <main>
-      <h1>Centro Shalom</h1>
-    </main>
-  );
+import { redirect } from 'next/navigation';
+import { defaultLocale } from '@/lib/i18n';
+
+export default function RootPage() {
+  redirect(`/${defaultLocale}`);
 }
