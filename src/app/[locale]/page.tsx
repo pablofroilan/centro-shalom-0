@@ -1,3 +1,4 @@
+import FeaturedNews from "@/components/layout/FeaturedNews";
 import HeroVideo from "@/components/layout/HeroVideo";
 import { isValidLocale } from '@/lib/i18n';
 import { notFound } from 'next/navigation';
@@ -15,6 +16,7 @@ export default async function Home({
   return (
     <>
       <HeroVideo locale={locale} />
+      <FeaturedNews locale={locale} />
       <main className="px-6 py-16 max-w-6xl mx-auto">
         <h2 className="text-3xl font-bold mb-6">
           {locale === 'es'

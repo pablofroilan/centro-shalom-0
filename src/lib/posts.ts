@@ -14,6 +14,7 @@ const frontmatterSchema = z.object({
   title: z.string(),
   date: z.string(),
   description: z.string(),
+  image: z.string().optional(),
 });
 
 export type PostMeta = z.infer<typeof frontmatterSchema>;
