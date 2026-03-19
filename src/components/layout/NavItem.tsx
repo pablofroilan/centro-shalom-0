@@ -2,8 +2,9 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { Item } from "@/lib/item";
 
-export default function NavItem({ item }) {
+export default function NavItem( item:Item ) {
   const [open, setOpen] = useState(false);
 
   return (
@@ -16,7 +17,7 @@ export default function NavItem({ item }) {
         {item.label}
       </span>
 
-      {item.children && open && (
+      {/*{item.children && open && (
         <div className="absolute top-full left-0 bg-white shadow-lg p-4">
 
           {item.children.map((child) => (
@@ -28,7 +29,7 @@ export default function NavItem({ item }) {
           ))}
 
         </div>
-      )}
+      )*/}
     </div>
   );
 }
