@@ -1,65 +1,91 @@
-import Link from "next/link";
-import { Locale } from "@/lib/i18n";
-import { getDictionary } from "@/lib/getDictionary";
-import LanguageSwitcher from "./language-switcher";
+'use client';
+
+import { useState } from 'react';
+import NavItem from './NavItem';
+import { NavItemType } from '@/types/navigation';
+import MobileMenu from './MobileMenu';
+import LanguageSwitcher from './language-switcher';
 
 type Props = {
-  locale: Locale;
+  locale: string;
 };
 
 export default function Navbar({ locale }: Props) {
-  const dict = getDictionary(locale);
+  // Estado para abrir/cerrar menú móvil
+  const [mobileOpen, setMobileOpen] = useState(false);
+
+  // Definición de navegación (puedes mover esto a otro archivo después)
+  const navItems: NavItemType[] = [
+    { label: 'Inicio', href: '/' },
+    {
+      label: 'Quiénes somos',
+      children: [
+        { label: 'Historia', href: '/historia' },
+        { label: 'Visión', href: '/vision' },
+      ],
+    },
+    {
+      label: 'Programas',
+      children: [
+        { label: 'Jóvenes', href: '/jovenes' },
+        { label: 'Niños', href: '/ninos' },
+      ],
+    },
+  ];
 
   return (
-    <header className="w-full border-b border-gray-200">
-      {/* Fila superior */}
-      <div className="flex items-center justify-between px-6 py-4">
-        {/* Izquierda: Logo + Nombre */}
+    <nav className="w-full bg-white border-b border-gray-200 shadow-md">
+      {/* ========================= */}
+      {/* FILA SUPERIOR (TOPBAR) */}
+      {/* ========================= */}
+      <div className="flex items-center justify-between px-6 py-3">
+        {/* Logo + nombre */}
         <div className="flex items-center gap-3">
-          <div className="h-10 w-10 bg-gray-300 rounded-md flex items-center justify-center font-bold">
-            CS
-          </div>
-          <span className="text-xl font-semibold tracking-tight">
-            {dict.hero.title}
-          </span>
+          <div className="w-10 h-10 bg-gray-300 rounded-md" />
+          <span className="font-bold text-lg">Centro Shalom</span>
         </div>
 
-        {/* Derecha: Buscador */}
-        <div>
+        {/* Desktop: buscador + idioma */}
+        <div className="hidden md:flex items-center gap-4">
+          {/* Input de búsqueda (no funcional aún) */}
           <input
             type="text"
-            placeholder={dict.nav.search}
-            className="border border-gray-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+            placeholder="Buscar..."
+            className="border border-gray-300 px-3 py-1 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
           />
+
+          {/* Selector de idioma */}
           <LanguageSwitcher />
         </div>
+
+        {/* Botón hamburguesa (solo mobile) */}
+        <button
+          className="md:hidden"
+          onClick={() => setMobileOpen(!mobileOpen)}
+        >
+          ☰
+        </button>
       </div>
 
-      {/* Fila inferior */}
-      <nav className="px-6 py-3 bg-gray-50">
-        <ul className="flex gap-8 text-sm font-medium">
-          <li>
-            <Link href={`/${locale}`} className="hover:text-blue-600 transition">
-              {dict.nav.home}
-            </Link>
-          </li>
-          <li>
-            <Link href={`/${locale}/programas`} className="hover:text-blue-600 transition">
-              {dict.nav.programs}
-            </Link>
-          </li>
-          <li>
-            <Link href={`/${locale}/equipo`}   className="hover:text-blue-600 transition">
-              {dict.nav.team}
-            </Link>
-          </li>
-          <li>
-            <Link href={`/${locale}/quienes-somos`} className="hover:text-blue-600 transition">
-              {dict.nav.about}
-            </Link>
-          </li>
-        </ul>
-      </nav>
-    </header>
+      {/* ========================= */}
+      {/* FILA INFERIOR (MENÚ) */}
+      {/* ========================= */}
+      <div className="bg-gray-50 hidden md:flex gap-8 text-sm font-medium items-center px-6 py-3 border-t-0">
+        {navItems.map((item, i) => (
+          <NavItem key={i} item={item} locale={locale} />
+        ))}
+      </div>
+
+      {/* ========================= */}
+      {/* MENÚ MOBILE */}
+      {/* ========================= */}
+      {mobileOpen && (
+        <MobileMenu
+          items={navItems}
+          locale={locale}
+          onClose={() => setMobileOpen(false)}
+        />
+      )}
+    </nav>
   );
 }
