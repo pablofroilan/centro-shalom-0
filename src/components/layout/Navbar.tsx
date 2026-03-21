@@ -5,27 +5,31 @@ import NavItem from './NavItem';
 import { NavItemType } from '@/types/navigation';
 import MobileMenu from './MobileMenu';
 import LanguageSwitcher from './language-switcher';
+import { getDictionary } from '@/lib/getDictionary';
+import { Locale } from '@/lib/i18n';
 
 type Props = {
-  locale: string;
+  locale: Locale;
 };
 
 export default function Navbar({ locale }: Props) {
   // Estado para abrir/cerrar menú móvil
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  // Definición de navegación (puedes mover esto a otro archivo después)
+  const dict = getDictionary(locale);
+
+  // Definición de navegación
   const navItems: NavItemType[] = [
-    { label: 'Inicio', href: '/' },
+    { label: dict.nav.home, href: '/' },
     {
-      label: 'Quiénes somos',
+      label: dict.nav.about,
       children: [
         { label: 'Historia', href: '/historia' },
         { label: 'Visión', href: '/vision' },
       ],
     },
     {
-      label: 'Programas',
+      label: dict.nav.programs,
       children: [
         { label: 'Jóvenes', href: '/jovenes' },
         { label: 'Niños', href: '/ninos' },
@@ -42,7 +46,7 @@ export default function Navbar({ locale }: Props) {
         {/* Logo + nombre */}
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 bg-gray-300 rounded-md" />
-          <span className="font-bold text-lg">Centro Shalom</span>
+          <span className="font-bold text-lg">{dict.hero.title}</span>
         </div>
 
         {/* Desktop: buscador + idioma */}
@@ -50,7 +54,7 @@ export default function Navbar({ locale }: Props) {
           {/* Input de búsqueda (no funcional aún) */}
           <input
             type="text"
-            placeholder="Buscar..."
+            placeholder={dict.nav.search}
             className="border border-gray-300 px-3 py-1 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
           />
 
