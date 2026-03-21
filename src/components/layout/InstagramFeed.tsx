@@ -18,12 +18,12 @@ export default function InstagramFeed() {
       <div className="max-w-5xl mx-auto">
         {/* 
           - Copiar src que da SnapWidget
-          - Este iframe carga el feed automáticamente
+          - Este iframe carga el feed automáticamente SE ACTUALIZA CADA 30 MINUTOS
         */}
         <div className="w-full overflow-hidden rounded-lg shadow-md">
           <iframe
             title="Instagram Feed"
-            src="https://snapwidget.com/embed/1120443" // ← REEMPLAZAR
+            src="https://snapwidget.com/embed/1120443"
             className="w-full h-[540px] border-0"
             allowTransparency={true}
             scrolling="no"
