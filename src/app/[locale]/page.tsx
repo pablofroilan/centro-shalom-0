@@ -5,6 +5,7 @@ import FeaturedEvents from '@/components/layout/FeaturedEvents';
 import TimelineSection from '@/components/layout/TimelineSection';
 import { isValidLocale } from '@/lib/i18n';
 import { notFound } from 'next/navigation';
+import InstagramFeed from '@/components/layout/InstagramFeed';
 
 export default async function Home({
   params,
@@ -19,7 +20,7 @@ export default async function Home({
   return (
     <>
       <HeroVideo locale={locale} />
-      <FeaturedNews locale={locale} />
+      <InstagramFeed />
       <Stats />
       <TimelineSection locale={locale} />
       {/*<FeaturedEvents locale={locale}/> */}
