@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import NavItem from './NavItem';
 import { NavItemType } from '@/types/navigation';
 import MobileMenu from './MobileMenu';
@@ -15,8 +15,23 @@ type Props = {
 export default function Navbar({ locale }: Props) {
   // Estado para abrir/cerrar menú móvil
   const [mobileOpen, setMobileOpen] = useState(false);
+  // Estado para detectar si se hizo scroll
+  const [scrolled, setScrolled] = useState(false);
 
   const dict = getDictionary(locale);
+
+  // Detectar scroll para cambiar el estilo del navbar
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 50);
+    };
+
+    // Verificar estado inicial (por si la página carga ya scrolleada)
+    handleScroll();
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   // Definición de navegación
   const navItems: NavItemType[] = [
@@ -37,15 +52,28 @@ export default function Navbar({ locale }: Props) {
     },
   ];
 
+  // Clases dinámicas según estado de scroll
+  // - Arriba (transparente): fondo transparente, texto blanco, sin sombra
+  // - Scrolled (sólido): fondo blanco, texto oscuro, sombra
+  const navClasses = scrolled
+    ? 'bg-white text-gray-900 shadow-md border-b border-gray-200'
+    : 'bg-transparent text-white border-b border-transparent';
+
   return (
-    <nav className="w-full bg-white border-b border-gray-200 shadow-md">
+    <nav
+      className={`fixed top-0 left-0 right-0 w-full z-50 transition-colors duration-300 ease-out ${navClasses}`}
+    >
       {/* ========================= */}
       {/* FILA SUPERIOR (TOPBAR) */}
       {/* ========================= */}
       <div className="flex items-center justify-between px-6 py-3">
         {/* Logo + nombre */}
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 bg-gray-300 rounded-md" />
+          <div
+            className={`w-10 h-10 rounded-md transition-colors duration-300 ease-out ${
+              scrolled ? 'bg-gray-300' : 'bg-white/20'
+            }`}
+          />
           <span className="font-bold text-lg">{dict.hero.title}</span>
         </div>
 
@@ -55,7 +83,11 @@ export default function Navbar({ locale }: Props) {
           <input
             type="text"
             placeholder={dict.nav.search}
-            className="border border-gray-300 px-3 py-1 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className={`px-3 py-1 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors duration-300 ease-out ${
+              scrolled
+                ? 'border border-gray-300 bg-white text-gray-900 placeholder:text-gray-500'
+                : 'border border-white/40 bg-white/10 text-white placeholder:text-white/70 backdrop-blur-sm'
+            }`}
           />
 
           {/* Selector de idioma */}
@@ -64,8 +96,9 @@ export default function Navbar({ locale }: Props) {
 
         {/* Botón hamburguesa (solo mobile) */}
         <button
-          className="md:hidden"
+          className="md:hidden text-2xl"
           onClick={() => setMobileOpen(!mobileOpen)}
+          aria-label="Toggle menu"
         >
           ☰
         </button>
@@ -74,7 +107,11 @@ export default function Navbar({ locale }: Props) {
       {/* ========================= */}
       {/* FILA INFERIOR (MENÚ) */}
       {/* ========================= */}
-      <div className="bg-gray-50 hidden md:flex gap-8 text-sm font-medium items-center px-6 py-3 border-t-0">
+      <div
+        className={`hidden md:flex gap-8 text-sm font-medium items-center px-6 py-3 transition-colors duration-300 ease-out ${
+          scrolled ? 'bg-gray-50' : 'bg-transparent'
+        }`}
+      >
         {navItems.map((item, i) => (
           <NavItem key={i} item={item} locale={locale} />
         ))}
