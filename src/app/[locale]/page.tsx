@@ -1,4 +1,5 @@
-import FeaturedNews from '@/components/layout/FeaturedNews';
+//import FeaturedNews from '@/components/layout/FeaturedNews';
+import InstagramFeed from '@/components/layout/InstagramFeed';
 import HeroVideo from '@/components/layout/HeroVideo';
 import Stats from '@/components/layout/Stats';
 import FeaturedEvents from '@/components/layout/FeaturedEvents';
@@ -19,7 +20,8 @@ export default async function Home({
   return (
     <>
       <HeroVideo locale={locale} />
-      <FeaturedNews locale={locale} />
+      {/*<FeaturedNews locale={locale} />*/}
+      <InstagramFeed limit={6} />
       <Stats />
       <TimelineSection locale={locale} />
       {/*<FeaturedEvents locale={locale}/> */}
