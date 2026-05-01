@@ -25,12 +25,12 @@ export default async function InstagramFeed({ limit = 8 }: Props) {
         </div>
 
         <Link
-          href="https://www.instagram.com/centroshalom/"
+          href="https://www.instagram.com/centro_shalom_/"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-orange-400 text-white font-medium text-sm hover:opacity-90 transition-opacity"
         >
-          @centroshalom
+          @centro_shalom_
           <svg
             className="w-4 h-4"
             viewBox="0 0 24 24"
