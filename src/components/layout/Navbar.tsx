@@ -7,6 +7,8 @@ import MobileMenu from './MobileMenu';
 import LanguageSwitcher from './language-switcher';
 import { getDictionary } from '@/lib/getDictionary';
 import { Locale } from '@/lib/i18n';
+import Image from 'next/image';
+import Link from 'next/link';
 
 type Props = {
   locale: Locale;
@@ -41,13 +43,31 @@ export default function Navbar({ locale }: Props) {
       children: [
         { label: 'Historia', href: '/historia' },
         { label: 'Visión', href: '/vision' },
+        { label: 'Areas de Trabajo', href: '/areas-de-trabajo' },
+        { label: 'Equipo', href: '/equipo' },
+        //maybe{ label: 'Testimonios', href: '/testimonios' },
       ],
     },
     {
       label: dict.nav.programs,
       children: [
-        { label: 'Jóvenes', href: '/jovenes' },
-        { label: 'Niños', href: '/ninos' },
+        { label: 'Curso de Líderes', href: '/curso-de-lideres' },
+        {
+          label: 'Curso de Transformación de Conflictos',
+          href: '/transformacion-de-conflictos',
+        },
+        { label: 'Curso de Sanidad de Traumas', href: '/sanidad-de-traumas' },
+        { label: 'Curso de Mediacción', href: '/mediaccion' },
+        { label: 'Campamento Conpaz', href: '/conpaz' },
+        { label: 'Campamento Juvenil', href: '/campamento-juvenil' },
+        {
+          label: 'Retiro de Hijos de Pastores',
+          href: '/retiro-hijos-de-pastores',
+        },
+        { label: 'Retiro de Matrimonios', href: '/retiro-de-matrimonios' },
+        { label: 'Retiro de Varones', href: '/retiro-de-varones' },
+        { label: 'Chales de Oración', href: '/chales-de-oracion' },
+        { label: 'Creacción', href: '/creaccion' },
       ],
     },
   ];
@@ -68,14 +88,38 @@ export default function Navbar({ locale }: Props) {
       {/* ========================= */}
       <div className="flex items-center justify-between px-6 py-3">
         {/* Logo + nombre */}
-        <div className="flex items-center gap-3">
-          <div
-            className={`w-10 h-10 rounded-md transition-colors duration-300 ease-out ${
-              scrolled ? 'bg-gray-300' : 'bg-white/20'
-            }`}
-          />
-          <span className="font-bold text-lg">{dict.hero.title}</span>
-        </div>
+        <Link
+          href={`/${locale}`}
+          className="flex items-center gap-3 group"
+          aria-label="Ir al inicio"
+        >
+          {/* Contenedor relativo: ambos logos se superponen y hacen cross-fade */}
+          <div className="relative left-5.5 w-15 h-15 shrink-0">
+            {/* Logo blanco (visible cuando navbar es transparente) */}
+            <Image
+              src="/logo/Logo-01-no-lema.png"
+              alt="Centro Shalom"
+              fill
+              priority
+              sizes="60px"
+              className={`object-contain transition-opacity duration-300 ease-out ${
+                scrolled ? 'opacity-0' : 'opacity-100'
+              }`}
+            />
+            {/* Logo a color (visible cuando navbar es sólido) */}
+            <Image
+              src="/logo/Logo-no-lema.png"
+              alt=""
+              fill
+              priority
+              sizes="60px"
+              aria-hidden="true"
+              className={`object-contain transition-opacity duration-300 ease-out ${
+                scrolled ? 'opacity-100' : 'opacity-0'
+              }`}
+            />
+          </div>
+        </Link>
 
         {/* Desktop: buscador + idioma */}
         <div className="hidden md:flex items-center gap-4">
