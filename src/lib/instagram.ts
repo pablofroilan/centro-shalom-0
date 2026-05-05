@@ -1,7 +1,9 @@
 import { InstagramPost } from '@/types/instagram';
 import { mockInstagramPosts } from './instagram-mock';
 
-const USE_MOCK_DATA = true; // Cambia a false para usar datos reales
+// Usa mocks solo si no hay credenciales configuradas
+const USE_MOCK_DATA =
+  !process.env.INSTAGRAM_ACCESS_TOKEN || !process.env.INSTAGRAM_USER_ID;
 
 // Funcion para obtener los posts más recientes de Instagram, cuando se obtenga el token de acceso hace fetch a Graph API de Instagram, pero por ahora devuelve datos mock
 export async function getInstagramPosts(
@@ -33,6 +35,7 @@ export async function getInstagramPosts(
 
     if (!response.ok) {
       console.error('Error fetching Instagram posts:', response.statusText);
+      console.error('user:', userId);
     }
 
     const data = await response.json();
