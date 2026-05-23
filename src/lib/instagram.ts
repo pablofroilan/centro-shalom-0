@@ -1,26 +1,24 @@
 import { InstagramPost } from '@/types/instagram';
 import { mockInstagramPosts } from './instagram-mock';
+import { getInstagramToken } from './instagram-token';
 
-// Usa mocks solo si no hay credenciales configuradas
-const USE_MOCK_DATA =
-  !process.env.INSTAGRAM_ACCESS_TOKEN || !process.env.INSTAGRAM_USER_ID;
-
-// Funcion para obtener los posts más recientes de Instagram, cuando se obtenga el token de acceso hace fetch a Graph API de Instagram, pero por ahora devuelve datos mock
+// Funcion para obtener los posts más recientes de Instagram.
+// El token ahora viene de Redis (con fallback a env var) vía getInstagramToken.
 export async function getInstagramPosts(
   limit: number = 6,
 ): Promise<InstagramPost[]> {
-  if (USE_MOCK_DATA) {
-    // Simula un retraso de red
+  // El user ID no es secreto y no cambia, así que sigue en env var
+  const userId = process.env.INSTAGRAM_USER_ID;
+  // El token puede venir de Redis (refrescado por el cron) o de la env var
+  const accessToken = await getInstagramToken();
+
+  // Si falta cualquiera de los dos, usamos mocks como fallback
+  if (!accessToken || !userId) {
+    console.warn(
+      '[instagram] Token o user ID no disponibles, usando datos mock.',
+    );
     await new Promise((resolve) => setTimeout(resolve, 500));
     return mockInstagramPosts.slice(0, limit);
-  }
-  // Aquí iría la lógica para obtener los datos reales de Instagram
-  const accessToken = process.env.INSTAGRAM_ACCESS_TOKEN;
-  const userId = process.env.INSTAGRAM_USER_ID;
-
-  if (!accessToken || !userId) {
-    console.warn('Instagram access token o user ID no configurados.');
-    return mockInstagramPosts.slice(0, limit); // Devuelve mock como fallback
   }
 
   const fields =
@@ -29,20 +27,34 @@ export async function getInstagramPosts(
 
   try {
     const response = await fetch(url, {
-      // Cachear la respuesta por 60 minutos, para no quemar el limit rate
+      // Cachear la respuesta por 60 minutos, para no quemar el rate limit
       next: { revalidate: 3600 },
     });
 
     if (!response.ok) {
-      console.error('Error fetching Instagram posts:', response.statusText);
-      console.error('user:', userId);
+      // Capturamos el cuerpo del error de Meta para diagnóstico
+      let errorBody = '';
+      try {
+        errorBody = await response.text();
+      } catch {
+        errorBody = '(sin body)';
+      }
+
+      // Prefijo distintivo para poder filtrar en los logs de Vercel
+      console.error('[INSTAGRAM_TOKEN_ALERT] Error al obtener posts:', {
+        status: response.status,
+        statusText: response.statusText,
+        body: errorBody,
+      });
+
+      // Fallback a mocks para que el sitio no se rompa
+      return mockInstagramPosts.slice(0, limit);
     }
 
     const data = await response.json();
     return data.data as InstagramPost[];
   } catch (error) {
-    console.error('Error fetching Instagram posts:', error);
-    // En caso de error, devuelve datos mock como fallback
+    console.error('[INSTAGRAM_TOKEN_ALERT] Error de red:', error);
     return mockInstagramPosts.slice(0, limit);
   }
 }
