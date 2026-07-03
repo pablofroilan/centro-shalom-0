@@ -3,10 +3,10 @@
 import { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import { NavItemType } from '@/types/navigation';
+import { useLocale } from 'next-intl';
 
 type Props = {
   item: NavItemType;
-  locale: string;
 };
 
 // Construye href con locale
@@ -14,9 +14,11 @@ function withLocale(href: string, locale: string) {
   return `/${locale}${href}`;
 }
 
-export default function NavItem({ item, locale }: Props) {
+export default function NavItem({ item }: Props) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
+
+  const locale = useLocale(); // Hook para obtener el locale actual
 
   // Cierra dropdown al hacer click fuera
   useEffect(() => {

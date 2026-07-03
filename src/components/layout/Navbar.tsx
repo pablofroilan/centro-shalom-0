@@ -9,18 +9,17 @@ import { getDictionary } from '@/lib/getDictionary';
 import { Locale } from '@/lib/i18n';
 import Image from 'next/image';
 import Link from 'next/link';
+import { useTranslations } from 'next-intl';
 
-type Props = {
-  locale: Locale;
-};
 
-export default function Navbar({ locale }: Props) {
+export default function Navbar() {
   // Estado para abrir/cerrar menú móvil
   const [mobileOpen, setMobileOpen] = useState(false);
   // Estado para detectar si se hizo scroll
   const [scrolled, setScrolled] = useState(false);
 
-  const dict = getDictionary(locale);
+  // useTranslations de next-intl para obtener traducciones dinámicas
+  const t = useTranslations('nav');
 
   // Detectar scroll para cambiar el estilo del navbar
   useEffect(() => {
@@ -37,37 +36,37 @@ export default function Navbar({ locale }: Props) {
 
   // Definición de navegación
   const navItems: NavItemType[] = [
-    { label: dict.nav.home, href: '/' },
+    { label: t('home'), href: '/' },
     {
-      label: dict.nav.about,
+      label: t('about'),
       children: [
-        { label: 'Historia', href: '/historia' },
-        { label: 'Visión', href: '/vision' },
-        { label: 'Areas de Trabajo', href: '/areas-de-trabajo' },
-        { label: 'Equipo', href: '/equipo' },
-        //maybe{ label: 'Testimonios', href: '/testimonios' },
+        { label: t('about_items.history'), href: '/historia' },
+        { label: t('about_items.vision'), href: '/vision' },
+        { label: t('about_items.workAreas'), href: '/areas-de-trabajo' },
+        { label: t('about_items.team'), href: '/equipo' },
+        //maybe{ label: t('about_items.testimonials'), href: '/testimonios' },
       ],
     },
     {
-      label: dict.nav.programs,
+      label: t('programs'),
       children: [
-        { label: 'Curso de Líderes', href: '/curso-de-lideres' },
+        { label: t('programs_items.leadersCourse'), href: '/curso-de-lideres' },
         {
-          label: 'Curso de Transformación de Conflictos',
+          label: t('programs_items.conflictTransformation'),
           href: '/transformacion-de-conflictos',
         },
-        { label: 'Curso de Sanidad de Traumas', href: '/sanidad-de-traumas' },
-        { label: 'Curso de Mediacción', href: '/mediaccion' },
-        { label: 'Campamento Conpaz', href: '/conpaz' },
-        { label: 'Campamento Juvenil', href: '/campamento-juvenil' },
+        { label: t('programs_items.traumaHealing'), href: '/sanidad-de-traumas' },
+        { label: t('programs_items.mediation'), href: '/mediaccion' },
+        { label: t('programs_items.conpazCamp'), href: '/conpaz' },
+        { label: t('programs_items.youthCamp'), href: '/campamento-juvenil' },
         {
-          label: 'Retiro de Hijos de Pastores',
+          label: t('programs_items.pastorsKidsRetreat'),
           href: '/retiro-hijos-de-pastores',
         },
-        { label: 'Retiro de Matrimonios', href: '/retiro-de-matrimonios' },
-        { label: 'Retiro de Varones', href: '/retiro-de-varones' },
-        { label: 'Chales de Oración', href: '/chales-de-oracion' },
-        { label: 'Creacción', href: '/creaccion' },
+        { label: t('programs_items.marriageRetreat'), href: '/retiro-de-matrimonios' },
+        { label: t('programs_items.menRetreat'), href: '/retiro-de-varones' },
+        { label: t('programs_items.prayerShawls'), href: '/chales-de-oracion' },
+        { label: t('programs_items.creaccion'), href: '/creaccion' },
       ],
     },
   ];
@@ -89,7 +88,7 @@ export default function Navbar({ locale }: Props) {
       <div className="flex items-center justify-between px-6 py-3">
         {/* Logo + nombre */}
         <Link
-          href={`/${locale}`}
+          href={`/`}
           className="flex items-center gap-3 group"
           aria-label="Ir al inicio"
         >
@@ -126,7 +125,7 @@ export default function Navbar({ locale }: Props) {
           {/* Input de búsqueda (no funcional aún) */}
           <input
             type="text"
-            placeholder={dict.nav.search}
+            placeholder={t('search')}
             className={`px-3 py-1 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors duration-300 ease-out ${
               scrolled
                 ? 'border border-gray-300 bg-white text-gray-900 placeholder:text-gray-500'
@@ -157,7 +156,7 @@ export default function Navbar({ locale }: Props) {
         }`}
       >
         {navItems.map((item, i) => (
-          <NavItem key={i} item={item} locale={locale} />
+          <NavItem key={i} item={item} />
         ))}
       </div>
 
@@ -167,7 +166,6 @@ export default function Navbar({ locale }: Props) {
       {mobileOpen && (
         <MobileMenu
           items={navItems}
-          locale={locale}
           onClose={() => setMobileOpen(false)}
         />
       )}

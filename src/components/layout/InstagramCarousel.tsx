@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from 'react';
 import useEmblaCarousel from 'embla-carousel-react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { useTranslations, useFormatter } from 'next-intl';
 import { InstagramPost } from '@/types/instagram';
 
 type Props = {
@@ -11,11 +12,8 @@ type Props = {
 };
 
 export default function InstagramCarousel({ posts }: Props) {
-  // Configuración de Embla:
-  // - loop: false (no es infinito, terminás al final)
-  // - align: 'start' (las slides se alinean a la izquierda)
-  // - dragFree: true (scroll libre, más natural en mobile)
-  // - containScroll: 'trimSnaps' (no hay espacio vacío al final)
+  const t = useTranslations('instagram');
+
   const [emblaRef, emblaApi] = useEmblaCarousel({
     loop: false,
     align: 'start',
@@ -26,7 +24,6 @@ export default function InstagramCarousel({ posts }: Props) {
   const [canScrollPrev, setCanScrollPrev] = useState(false);
   const [canScrollNext, setCanScrollNext] = useState(false);
 
-  // Funciones para los botones de navegación
   const scrollPrev = useCallback(() => {
     emblaApi?.scrollPrev();
   }, [emblaApi]);
@@ -35,7 +32,6 @@ export default function InstagramCarousel({ posts }: Props) {
     emblaApi?.scrollNext();
   }, [emblaApi]);
 
-  // Actualiza el estado de los botones (deshabilitados si no se puede scrollear)
   const onSelect = useCallback(() => {
     if (!emblaApi) return;
     setCanScrollPrev(emblaApi.canScrollPrev());
@@ -59,8 +55,6 @@ export default function InstagramCarousel({ posts }: Props) {
       }
     });
 
-    // Fallback: forzar un reInit después de 100ms por si las
-    // mediciones iniciales fueron incorrectas
     const timer = setTimeout(() => {
       emblaApi.reInit();
     }, 100);
@@ -82,11 +76,7 @@ export default function InstagramCarousel({ posts }: Props) {
 
   return (
     <div className="relative">
-      {/* ========================= */}
       {/* VIEWPORT DE EMBLA */}
-      {/* ========================= */}
-      {/* py-2 da espacio para que la sombra de las cards no se corte */}
-      {/* px-1 da espacio lateral mínimo */}
       <div className="overflow-hidden -mx-1" ref={emblaRef}>
         <div className="flex gap-4 py-2 px-1">
           {posts.map((post) => (
@@ -95,15 +85,11 @@ export default function InstagramCarousel({ posts }: Props) {
         </div>
       </div>
 
-      {/* ========================= */}
-      {/* BOTONES DE NAVEGACIÓN */}
-      {/* ========================= */}
-
       {/* Botón anterior */}
       <button
         onClick={scrollPrev}
         disabled={!canScrollPrev}
-        aria-label="Slide anterior"
+        aria-label={t('prevSlide')}
         className="hidden md:flex absolute left-2 top-1/2 -translate-y-1/2 z-10 w-10 h-10 items-center justify-center rounded-full bg-white shadow-lg ring-1 ring-black/5 hover:bg-gray-50 disabled:opacity-40 disabled:cursor-not-allowed transition-opacity duration-200"
       >
         <svg
@@ -124,7 +110,7 @@ export default function InstagramCarousel({ posts }: Props) {
       <button
         onClick={scrollNext}
         disabled={!canScrollNext}
-        aria-label="Slide siguiente"
+        aria-label={t('nextSlide')}
         className="hidden md:flex absolute right-2 top-1/2 -translate-y-1/2 z-10 w-10 h-10 items-center justify-center rounded-full bg-white shadow-lg ring-1 ring-black/5 hover:bg-gray-50 disabled:opacity-40 disabled:cursor-not-allowed transition-opacity duration-200"
       >
         <svg
@@ -141,31 +127,32 @@ export default function InstagramCarousel({ posts }: Props) {
         </svg>
       </button>
 
-      {/* ========================= */}
       {/* HINT VISUAL EN MOBILE */}
-      {/* ========================= */}
       <p className="md:hidden text-xs text-gray-500 text-center mt-4">
-        Desliza para ver más →
+        {t('swipeHint')}
       </p>
     </div>
   );
 }
 
 // ========================================
-// CARD INDIVIDUAL (con imagen + descripción)
+// CARD INDIVIDUAL
 // ========================================
 function InstagramCard({ post }: { post: InstagramPost }) {
+  const t = useTranslations('instagram');
+  const format = useFormatter();
+
   const imageUrl =
     post.media_type === 'VIDEO' && post.thumbnail_url
       ? post.thumbnail_url
       : post.media_url;
 
-  // Formatear fecha en formato corto en español
-  const formattedDate = new Intl.DateTimeFormat('es-CL', {
+  // Fecha formateada según el locale activo (es → "5 may 2026", en → "May 5, 2026")
+  const formattedDate = format.dateTime(new Date(post.timestamp), {
     day: 'numeric',
     month: 'short',
     year: 'numeric',
-  }).format(new Date(post.timestamp));
+  });
 
   return (
     <div
@@ -187,7 +174,7 @@ function InstagramCard({ post }: { post: InstagramPost }) {
         <div className="relative aspect-square bg-gray-100">
           <Image
             src={imageUrl}
-            alt={post.caption?.slice(0, 100) || 'Publicación de Instagram'}
+            alt={post.caption?.slice(0, 100) || t('altFallback')}
             fill
             sizes="(max-width: 640px) 85vw, (max-width: 768px) 60vw, (max-width: 1024px) 45vw, 32vw"
             className="object-cover"
@@ -196,7 +183,7 @@ function InstagramCard({ post }: { post: InstagramPost }) {
           {/* Badge tipo de media */}
           {post.media_type !== 'IMAGE' && (
             <div className="absolute top-2 right-2 bg-black/70 text-white text-xs px-2 py-1 rounded">
-              {post.media_type === 'VIDEO' ? '▶ Video' : '◫ Galería'}
+              {post.media_type === 'VIDEO' ? t('badgeVideo') : t('badgeGallery')}
             </div>
           )}
         </div>
@@ -204,7 +191,7 @@ function InstagramCard({ post }: { post: InstagramPost }) {
         {/* Caption + fecha */}
         <div className="p-4">
           <p className="text-sm text-gray-700 line-clamp-3 leading-relaxed">
-            {post.caption || 'Ver publicación en Instagram'}
+            {post.caption || t('viewPost')}
           </p>
           <p className="text-xs text-gray-400 mt-3">{formattedDate}</p>
         </div>

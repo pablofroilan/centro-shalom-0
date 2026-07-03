@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { getTranslations } from 'next-intl/server';
 import { getInstagramPosts } from '@/lib/instagram';
 import InstagramCarousel from './InstagramCarousel';
 
@@ -8,6 +9,7 @@ type Props = {
 
 export default async function InstagramFeed({ limit = 8 }: Props) {
   const posts = await getInstagramPosts(limit);
+  const t = await getTranslations('instagram');
 
   return (
     <section className="py-16 px-6 max-w-7xl mx-auto">
@@ -17,11 +19,9 @@ export default async function InstagramFeed({ limit = 8 }: Props) {
       <div className="flex items-end justify-between mb-10 flex-wrap gap-4">
         <div>
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
-            Síguenos en Instagram
+            {t('title')}
           </h2>
-          <p className="text-gray-600 mt-2">
-            Las últimas novedades de nuestra comunidad
-          </p>
+          <p className="text-gray-600 mt-2">{t('subtitle')}</p>
         </div>
 
         <Link
@@ -30,7 +30,7 @@ export default async function InstagramFeed({ limit = 8 }: Props) {
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-orange-400 text-white font-medium text-sm hover:opacity-90 transition-opacity"
         >
-          @centro_shalom_
+          {t('handle')}
           <svg
             className="w-4 h-4"
             viewBox="0 0 24 24"

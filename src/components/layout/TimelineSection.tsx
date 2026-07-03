@@ -1,16 +1,11 @@
+import { getLocale } from 'next-intl/server';
 import { getAllEvents } from '@/lib/events';
-import Timeline from './Timeline';
 import { Locale } from '@/lib/i18n';
+import Timeline from './Timeline';
 
-type Props = {
-  locale: Locale;
-};
-
-export default async function TimelineSection({ locale }: Props) {
+export default async function TimelineSection() {
+  const locale = (await getLocale()) as Locale;
   const events = await getAllEvents(locale);
-
-  // opcional: limitar cantidad
   const timelineEvents = events.slice(0, 5);
-
-  return <Timeline events={timelineEvents} locale={locale} />;
+  return <Timeline events={timelineEvents} />;
 }

@@ -2,10 +2,10 @@
 
 import Link from 'next/link';
 import { NavItemType } from '@/types/navigation';
+import { useLocale } from 'next-intl';
 
 type Props = {
   items: NavItemType[];
-  locale: string;
   onClose: () => void;
 };
 
@@ -14,7 +14,10 @@ function withLocale(href: string, locale: string) {
   return `/${locale}${href}`;
 }
 
-export default function MobileMenu({ items, locale, onClose }: Props) {
+export default function MobileMenu({ items, onClose }: Props) {
+
+  const locale = useLocale(); // Hook para obtener el locale actual
+  
   return (
     <div className="md:hidden bg-white border-t px-6 py-4">
       {items.map((item, i) => (

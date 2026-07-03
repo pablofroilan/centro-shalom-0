@@ -1,9 +1,10 @@
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer"
-import { getDictionary } from "@/lib/getDictionary";
-import { isValidLocale, Locale } from "@/lib/i18n";
+/*import { getDictionary } from "@/lib/getDictionary";
+import { isValidLocale, Locale } from "@/lib/i18n";*/
 import { NextIntlClientProvider } from "next-intl";
 import { notFound } from "next/navigation";
+import { getMessages } from "next-intl/server";
 
 export default async function LocaleLayout({
   children,
@@ -15,16 +16,12 @@ export default async function LocaleLayout({
 
   const { locale } = await params;
 
-  if (!isValidLocale(locale)) {
-    notFound();
-  }
-
-  const messages = getDictionary(locale as Locale);
+  const messages = await getMessages();
 
   return (
     <>
     <NextIntlClientProvider locale={locale} messages={messages}>
-      <Navbar locale={locale} />
+      <Navbar />
       <main>{children}</main>
       <Footer />
     </NextIntlClientProvider>
