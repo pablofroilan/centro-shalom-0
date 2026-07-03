@@ -1,17 +1,16 @@
-import {getRequestConfig} from 'next-intl/server'
-import {getDictionary} from '@/lib/getDictionary'
-import {locales} from '@/lib/i18n'
+import { getRequestConfig } from 'next-intl/server';
+import { hasLocale } from 'next-intl';
+import { routing } from './routing';
 
-export default getRequestConfig(async ({locale}) => {
-
-  if (!locale || !locales.includes(locale as any)) {
-    locale = 'es'
-  }
-
-  const messages = await getDictionary(locale as any)
+export default getRequestConfig(async ({ requestLocale }) => {
+  // requestLocale es una promesa con el locale de la URL
+  const requested = await requestLocale;
+  const locale = hasLocale(routing.locales, requested)
+    ? requested
+    : routing.defaultLocale;
 
   return {
     locale,
-    messages
-  }
-})
+    messages: (await import(`../../messages/${locale}.json`)).default,
+  };
+});

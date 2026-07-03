@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "programs": "Programas",
+    "team": "Equipo",
+    "about": "Quiénes somos",
+    "search": "Buscar...",
+    "ariaToggleMenu": "Abrir o cerrar menú",
+    "ariaGoHome": "Ir al inicio",
+    "about_items": {
+      "history": "Historia",
+      "vision": "Visión",
+      "workAreas": "Áreas de Trabajo",
+      "team": "Equipo"
+    },
+    "programs_items": {
+      "leadersCourse": "Curso de Líderes",
+      "conflictTransformation": "Curso de Transformación de Conflictos",
+      "traumaHealing": "Curso de Sanidad de Traumas",
+      "mediation": "Curso de Mediacción",
+      "conpazCamp": "Campamento Conpaz",
+      "youthCamp": "Campamento Juvenil",
+      "pastorsKidsRetreat": "Retiro de Hijos de Pastores",
+      "marriageRetreat": "Retiro de Matrimonios",
+      "menRetreat": "Retiro de Varones",
+      "prayerShawls": "Chales de Oración",
+      "creaccion": "Creacción"
+    }
+  },
+  "hero": {
+    "title": "Centro Shalom",
+    "subtitle": "Un lugar de formación, comunidad y crecimiento espiritual",
+    "button": "Conoce más"
+  },
+  "mission": {
+    "title": "Nuestra Misión",
+    "description": "Somos una comunidad de fe comprometida con el amor, la compasión y el servicio a los demás. Nuestra misión es compartir el mensaje de esperanza y redención a través de Jesucristo, promoviendo valores cristianos y apoyando a nuestra comunidad local e internacional."
+  },
+  "timeline": {
+    "title": "Fechas Importantes"
+  },
+  "languageSwitcher": {
+    "label": "Cambiar idioma",
+    "es": "ES",
+    "en": "EN"
+  },
+  "instagram": {
+    "title": "Síguenos en Instagram",
+    "subtitle": "Las últimas novedades de nuestra comunidad",
+    "handle": "@centro_shalom_",
+    "prevSlide": "Slide anterior",
+    "nextSlide": "Slide siguiente",
+    "swipeHint": "Desliza para ver más →",
+    "viewPost": "Ver publicación en Instagram",
+    "altFallback": "Publicación de Instagram",
+    "badgeVideo": "▶ Video",
+    "badgeGallery": "◫ Galería"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "Home",
+    "programs": "Programs",
+    "team": "Team",
+    "about": "About us",
+    "search": "Search...",
+    "ariaToggleMenu": "Toggle menu",
+    "ariaGoHome": "Go to home",
+    "about_items": {
+      "history": "History",
+      "vision": "Vision",
+      "workAreas": "Work Areas",
+      "team": "Team"
+    },
+    "programs_items": {
+      "leadersCourse": "Leaders Course",
+      "conflictTransformation": "Conflict Transformation Course",
+      "traumaHealing": "Trauma Healing Course",
+      "mediation": "Mediation Course",
+      "conpazCamp": "Conpaz Camp",
+      "youthCamp": "Youth Camp",
+      "pastorsKidsRetreat": "Pastors' Kids Retreat",
+      "marriageRetreat": "Marriage Retreat",
+      "menRetreat": "Men's Retreat",
+      "prayerShawls": "Prayer Shawls",
+      "creaccion": "Creaccion"
+    }
+  },
+  "hero": {
+    "title": "Shalom Center",
+    "subtitle": "A place for formation, community and spiritual growth",
+    "button": "Learn more"
+  },
+  "mission": {
+    "title": "Our Mission",
+    "description": "We are a community of faith committed to love, compassion, and service to others. Our mission is to share the message of hope and redemption through Jesus Christ, promoting Christian values and supporting our local and international community."
+  },
+  "timeline": {
+    "title": "Important Dates"
+  },
+  "languageSwitcher": {
+    "label": "Switch language",
+    "es": "ES",
+    "en": "EN"
+  },
+  "instagram": {
+    "title": "Follow us on Instagram",
+    "subtitle": "The latest news from our community",
+    "handle": "@centro_shalom_",
+    "prevSlide": "Previous slide",
+    "nextSlide": "Next slide",
+    "swipeHint": "Swipe to see more →",
+    "viewPost": "View post on Instagram",
+    "altFallback": "Instagram post",
+    "badgeVideo": "▶ Video",
+    "badgeGallery": "◫ Gallery"
+  }
+}
