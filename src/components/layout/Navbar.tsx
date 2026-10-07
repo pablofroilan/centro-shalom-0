@@ -10,6 +10,7 @@ import { Locale } from '@/lib/i18n';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
+import SearchBar from './search-bar';
 
 
 export default function Navbar() {
@@ -123,15 +124,7 @@ export default function Navbar() {
         {/* Desktop: buscador + idioma */}
         <div className="hidden md:flex items-center gap-4">
           {/* Input de búsqueda (no funcional aún) */}
-          <input
-            type="text"
-            placeholder={t('search')}
-            className={`px-3 py-1 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors duration-300 ease-out ${
-              scrolled
-                ? 'border border-gray-300 bg-white text-gray-900 placeholder:text-gray-500'
-                : 'border border-white/40 bg-white/10 text-white placeholder:text-white/70 backdrop-blur-sm'
-            }`}
-          />
+          <SearchBar scrolled={scrolled} />
 
           {/* Selector de idioma */}
           <LanguageSwitcher />

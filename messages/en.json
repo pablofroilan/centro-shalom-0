@@ -55,5 +55,29 @@
     "altFallback": "Instagram post",
     "badgeVideo": "▶ Video",
     "badgeGallery": "◫ Gallery"
+  },
+  "search": {
+  "placeholder": "Search...",
+  "noResults": "No results found",
+  "viewAllResults": "View all results ({count})",
+  "resultsFor": "Results for \"{query}\"",
+  "items": {
+    "home": { "title": "Home", "description": "Back to the main page" },
+    "history": { "title": "History", "description": "Learn about Centro Shalom's history" },
+    "vision": { "title": "Vision", "description": "Our vision as a community" },
+    "workAreas": { "title": "Work Areas", "description": "The areas we work in" },
+    "team": { "title": "Team", "description": "Meet our team" },
+    "leadersCourse": { "title": "Leaders Course", "description": "Formation for community leaders" },
+    "conflictTransformation": { "title": "Conflict Transformation Course", "description": "Tools for conflict resolution" },
+    "traumaHealing": { "title": "Trauma Healing Course", "description": "Support for emotional healing" },
+    "mediation": { "title": "Mediation Course", "description": "Training in conflict mediation" },
+    "conpazCamp": { "title": "Conpaz Camp", "description": "A peace formation camp" },
+    "youthCamp": { "title": "Youth Camp", "description": "A camp for young people" },
+    "pastorsKidsRetreat": { "title": "Pastors' Kids Retreat", "description": "A space for pastors' children" },
+    "marriageRetreat": { "title": "Marriage Retreat", "description": "A space to strengthen marriage" },
+    "menRetreat": { "title": "Men's Retreat", "description": "A formation space for men" },
+    "prayerShawls": { "title": "Prayer Shawls", "description": "A prayer and intercession ministry" },
+    "creaccion": { "title": "Creaccion", "description": "A creation and community action program" }
   }
+}
 }
