@@ -207,6 +207,16 @@
       { "name": "Name pending", "role": "Role pending" },
       { "name": "Name pending", "role": "Role pending" }
     ]
+  },
+  "workAreas": {
+    "heroTitle": "Work Areas",
+    "heroDescription": "The different fronts on which we serve our community",
+    "areas": [
+      { "title": "Area pending", "description": "Description pending" },
+      { "title": "Area pending", "description": "Description pending" },
+      { "title": "Area pending", "description": "Description pending" },
+      { "title": "Area pending", "description": "Description pending" }
+    ]
   }
 
 }

@@ -206,5 +206,15 @@
       { "name": "Nombre pendiente", "role": "Cargo pendiente" },
       { "name": "Nombre pendiente", "role": "Cargo pendiente" }
     ]
+  },
+  "workAreas": {
+    "heroTitle": "Áreas de Trabajo",
+    "heroDescription": "Los distintos frentes en los que servimos a nuestra comunidad",
+    "areas": [
+      { "title": "Área pendiente", "description": "Descripción pendiente" },
+      { "title": "Área pendiente", "description": "Descripción pendiente" },
+      { "title": "Área pendiente", "description": "Descripción pendiente" },
+      { "title": "Área pendiente", "description": "Descripción pendiente" }
+    ]
   }
 }
