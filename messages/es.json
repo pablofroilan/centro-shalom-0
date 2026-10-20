@@ -97,5 +97,104 @@
       "Creemos en el poder transformador de la comunidad: cuando las personas se acompañan unas a otras con amor y verdad, el cambio profundo se vuelve posible. Por eso trabajamos para que cada programa, retiro y encuentro sea una puerta hacia esa transformación.",
       "Nuestra visión es seguir extendiendo este trabajo más allá de nuestras fronteras, llevando esperanza y herramientas concretas a cada vez más personas y comunidades que lo necesiten."
     ]
+  },
+  "programs": {
+    "labels": {
+      "duration": "Duración",
+      "modality": "Modalidad",
+      "audience": "Dirigido a",
+      "cta": "Quiero inscribirme"
+    },
+    "leadersCourse": {
+      "heroTitle": "Curso de Líderes",
+      "heroDescription": "Formación integral para quienes guían y acompañan a otros",
+      "duration": "4 días",
+      "modality": "Presencial, en el Centro Shalom",
+      "audience": "Líderes de ministerio y quienes se preparan para liderar",
+      "body": [
+        "El Curso de Líderes es un espacio de formación pensado para quienes ya ejercen un rol de liderazgo en su comunidad, o se preparan para hacerlo. A lo largo de ocho semanas, trabajamos herramientas prácticas de acompañamiento, comunicación y cuidado personal, junto con fundamentos de liderazgo con propósito.",
+        "Cada encuentro combina enseñanza, dinámicas grupales y espacios de reflexión personal, para que lo aprendido se integre tanto a nivel práctico como espiritual."
+      ]
+    },
+    "conflictTransformation": {
+      "heroTitle": "Curso de Transformación de Conflictos",
+      "heroDescription": "Contenido pendiente",
+      "duration": "Contenido pendiente",
+      "modality": "Contenido pendiente",
+      "audience": "Contenido pendiente",
+      "body": ["Contenido pendiente"]
+    },
+    "traumaHealing": {
+      "heroTitle": "Curso de Sanidad de Traumas",
+      "heroDescription": "Contenido pendiente",
+      "duration": "Contenido pendiente",
+      "modality": "Contenido pendiente",
+      "audience": "Contenido pendiente",
+      "body": ["Contenido pendiente"]
+    },
+    "mediation": {
+      "heroTitle": "Curso de Mediacción",
+      "heroDescription": "Contenido pendiente",
+      "duration": "Contenido pendiente",
+      "modality": "Contenido pendiente",
+      "audience": "Contenido pendiente",
+      "body": ["Contenido pendiente"]
+    },
+    "conpazCamp": {
+      "heroTitle": "Campamento Conpaz",
+      "heroDescription": "Contenido pendiente",
+      "duration": "Contenido pendiente",
+      "modality": "Contenido pendiente",
+      "audience": "Contenido pendiente",
+      "body": ["Contenido pendiente"]
+    },
+    "youthCamp": {
+      "heroTitle": "Campamento Juvenil",
+      "heroDescription": "Contenido pendiente",
+      "duration": "Contenido pendiente",
+      "modality": "Contenido pendiente",
+      "audience": "Contenido pendiente",
+      "body": ["Contenido pendiente"]
+    },
+    "pastorsKidsRetreat": {
+      "heroTitle": "Retiro de Hijos de Pastores",
+      "heroDescription": "Contenido pendiente",
+      "duration": "Contenido pendiente",
+      "modality": "Contenido pendiente",
+      "audience": "Contenido pendiente",
+      "body": ["Contenido pendiente"]
+    },
+    "marriageRetreat": {
+      "heroTitle": "Retiro de Matrimonios",
+      "heroDescription": "Contenido pendiente",
+      "duration": "Contenido pendiente",
+      "modality": "Contenido pendiente",
+      "audience": "Contenido pendiente",
+      "body": ["Contenido pendiente"]
+    },
+    "menRetreat": {
+      "heroTitle": "Retiro de Varones",
+      "heroDescription": "Contenido pendiente",
+      "duration": "Contenido pendiente",
+      "modality": "Contenido pendiente",
+      "audience": "Contenido pendiente",
+      "body": ["Contenido pendiente"]
+    },
+    "prayerShawls": {
+      "heroTitle": "Chales de Oración",
+      "heroDescription": "Contenido pendiente",
+      "duration": "Contenido pendiente",
+      "modality": "Contenido pendiente",
+      "audience": "Contenido pendiente",
+      "body": ["Contenido pendiente"]
+    },
+    "creaccion": {
+      "heroTitle": "Creacción",
+      "heroDescription": "Contenido pendiente",
+      "duration": "Contenido pendiente",
+      "modality": "Contenido pendiente",
+      "audience": "Contenido pendiente",
+      "body": ["Contenido pendiente"]
+    }
   }
 }

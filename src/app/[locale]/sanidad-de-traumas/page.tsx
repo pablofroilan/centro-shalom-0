@@ -1,37 +1,30 @@
-"use client";
+import { getTranslations, setRequestLocale } from 'next-intl/server';
+import ProgramPage from '@/components/layout/ProgramPage';
 
-import Image from "next/image";
-import { useEffect, useState } from "react";
+type Props = { params: Promise<{ locale: string }> };
 
-export default function SanidadDeTraumasPage() {
-    const [offset, setOffset] = useState(0);
+export default async function Page({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
 
-    useEffect(() => {
-        const handleScroll = () => {
-          setOffset(window.scrollY * 0.5);
-        };
-            window.addEventListener('scroll', handleScroll, { passive: true });
-            return () => window.removeEventListener('scroll', handleScroll);
-        }, []);
+  const t = await getTranslations('programs.traumaHealing');
+  const labels = await getTranslations('programs.labels');
 
-    return (
-            <>
-                <section className="relative h-screen overflow-hidden">
-                    <Image
-                        src="/images/bienvenida.png"
-                        alt="Sanidad de Traumas"
-                        className="absolute inset-0 object-cover -z-10"
-                        fill
-                    />
-                    <div className="absolute inset-0 bg-black/60 -z-10" />
-                    <div className="relative z-10 flex flex-col items-center justify-center h-full text-white text-center px-6">
-                        <h1 className="text-4xl md:text-6xl font-bold mb-6">Sanidad de Traumas</h1>
-                        <p className="max-w-2xl text-lg md:text-xl text-gray-200">
-                        Bienvenido a la página de Sanidad de Traumas.
-                        </p>
-                    </div>
-                </section>
-            </>
-        );
-        
+  return (
+    <ProgramPage
+      heroTitle={t('heroTitle')}
+      heroDescription={t('heroDescription')}
+      image="/images/bienvenida.png"
+      duration={t('duration')}
+      modality={t('modality')}
+      audience={t('audience')}
+      body={t.raw('body') as string[]}
+      labels={{
+        duration: labels('duration'),
+        modality: labels('modality'),
+        audience: labels('audience'),
+        cta: labels('cta'),
+      }}
+    />
+  );
 }

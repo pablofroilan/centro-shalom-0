@@ -98,5 +98,104 @@
       "We believe in the transformative power of community: when people walk alongside one another with love and truth, deep change becomes possible. That's why we work to make every program, retreat, and gathering a door toward that transformation.",
       "Our vision is to keep extending this work beyond our borders, bringing hope and concrete tools to more and more people and communities in need."
     ]
+  },
+  "programs": {
+    "labels": {
+      "duration": "Duration",
+      "modality": "Format",
+      "audience": "Who it's for",
+      "cta": "I want to enroll"
+    },
+    "leadersCourse": {
+      "heroTitle": "Leaders Course",
+      "heroDescription": "Comprehensive formation for those who guide and accompany others",
+      "duration": "4 days",
+      "modality": "In-person, at Centro Shalom",
+      "audience": "Ministry leaders and those preparing to lead",
+      "body": [
+        "The Leaders Course is a formation space designed for those already in a leadership role in their community, or preparing to take one on. Over eight weeks, we work through practical tools for accompaniment, communication, and self-care, alongside the foundations of purposeful leadership.",
+        "Each session combines teaching, group dynamics, and personal reflection, so that what's learned becomes integrated both practically and spiritually."
+      ]
+    },
+    "conflictTransformation": {
+      "heroTitle": "Conflict Transformation Course",
+      "heroDescription": "Content pending",
+      "duration": "Content pending",
+      "modality": "Content pending",
+      "audience": "Content pending",
+      "body": ["Content pending"]
+    },
+    "traumaHealing": {
+      "heroTitle": "Trauma Healing Course",
+      "heroDescription": "Content pending",
+      "duration": "Content pending",
+      "modality": "Content pending",
+      "audience": "Content pending",
+      "body": ["Content pending"]
+    },
+    "mediation": {
+      "heroTitle": "Mediation Course",
+      "heroDescription": "Content pending",
+      "duration": "Content pending",
+      "modality": "Content pending",
+      "audience": "Content pending",
+      "body": ["Content pending"]
+    },
+    "conpazCamp": {
+      "heroTitle": "Conpaz Camp",
+      "heroDescription": "Content pending",
+      "duration": "Content pending",
+      "modality": "Content pending",
+      "audience": "Content pending",
+      "body": ["Content pending"]
+    },
+    "youthCamp": {
+      "heroTitle": "Youth Camp",
+      "heroDescription": "Content pending",
+      "duration": "Content pending",
+      "modality": "Content pending",
+      "audience": "Content pending",
+      "body": ["Content pending"]
+    },
+    "pastorsKidsRetreat": {
+      "heroTitle": "Pastors' Kids Retreat",
+      "heroDescription": "Content pending",
+      "duration": "Content pending",
+      "modality": "Content pending",
+      "audience": "Content pending",
+      "body": ["Content pending"]
+    },
+    "marriageRetreat": {
+      "heroTitle": "Marriage Retreat",
+      "heroDescription": "Content pending",
+      "duration": "Content pending",
+      "modality": "Content pending",
+      "audience": "Content pending",
+      "body": ["Content pending"]
+    },
+    "menRetreat": {
+      "heroTitle": "Men's Retreat",
+      "heroDescription": "Content pending",
+      "duration": "Content pending",
+      "modality": "Content pending",
+      "audience": "Content pending",
+      "body": ["Content pending"]
+    },
+    "prayerShawls": {
+      "heroTitle": "Prayer Shawls",
+      "heroDescription": "Content pending",
+      "duration": "Content pending",
+      "modality": "Content pending",
+      "audience": "Content pending",
+      "body": ["Content pending"]
+    },
+    "creaccion": {
+      "heroTitle": "Creaccion",
+      "heroDescription": "Content pending",
+      "duration": "Content pending",
+      "modality": "Content pending",
+      "audience": "Content pending",
+      "body": ["Content pending"]
+    }
   }
 }
