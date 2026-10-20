@@ -1,37 +1,34 @@
-"use client";
+import { getTranslations, setRequestLocale } from 'next-intl/server';
+import PageHero from '@/components/layout/PageHero';
 
-import Image from "next/image";
-import { useEffect, useState } from "react";
+type Props = {
+  params: Promise<{ locale: string }>;
+};
 
-export default function VisionPage() {
-    const [offset, setOffset] = useState(0);
+export default async function VisionPage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
 
-    useEffect(() => {
-        const handleScroll = () => {
-          setOffset(window.scrollY * 0.5);
-        };
-            window.addEventListener('scroll', handleScroll, { passive: true });
-            return () => window.removeEventListener('scroll', handleScroll);
-        }, []);
+  const t = await getTranslations('vision');
+  const paragraphs = t.raw('body') as string[];
 
-    return (
-            <>
-                <section className="relative h-screen overflow-hidden">
-                    <Image
-                        src="/images/bienvenida.png"
-                        alt="Visión"
-                        className="absolute inset-0 object-cover -z-10"
-                        fill
-                    />
-                    <div className="absolute inset-0 bg-black/60 -z-10" />
-                    <div className="relative z-10 flex flex-col items-center justify-center h-full text-white text-center px-6">
-                        <h1 className="text-4xl md:text-6xl font-bold mb-6">Visión</h1>
-                        <p className="max-w-2xl text-lg md:text-xl text-gray-200">
-                        Nuestra visión es...
-                        </p>
-                    </div>
-                </section>
-            </>
-        );
-        
+  return (
+    <>
+      <PageHero
+        title={t('heroTitle')}
+        description={t('heroDescription')}
+        image="/images/bienvenida.png"
+      />
+
+      <main className="px-6 py-20 max-w-3xl mx-auto">
+        <div className="space-y-6">
+          {paragraphs.map((paragraph, i) => (
+            <p key={i} className="text-gray-700 text-lg leading-relaxed">
+              {paragraph}
+            </p>
+          ))}
+        </div>
+      </main>
+    </>
+  );
 }
