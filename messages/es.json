@@ -56,28 +56,37 @@
     "badgeVideo": "▶ Video",
     "badgeGallery": "◫ Galería"
   },
-  "search": {
-  "placeholder": "Buscar...",
-  "noResults": "No se encontraron resultados",
-  "viewAllResults": "Ver todos los resultados ({count})",
-  "resultsFor": "Resultados para \"{query}\"",
-  "items": {
-    "home": { "title": "Inicio", "description": "Vuelve a la página principal" },
-    "history": { "title": "Historia", "description": "Conoce la historia de Centro Shalom" },
-    "vision": { "title": "Visión", "description": "Nuestra visión como comunidad" },
-    "workAreas": { "title": "Áreas de Trabajo", "description": "Las áreas en las que trabajamos" },
-    "team": { "title": "Equipo", "description": "Conoce a nuestro equipo" },
-    "leadersCourse": { "title": "Curso de Líderes", "description": "Formación para líderes de la comunidad" },
-    "conflictTransformation": { "title": "Curso de Transformación de Conflictos", "description": "Herramientas para la resolución de conflictos" },
-    "traumaHealing": { "title": "Curso de Sanidad de Traumas", "description": "Acompañamiento para la sanidad emocional" },
-    "mediation": { "title": "Curso de Mediacción", "description": "Formación en mediación de conflictos" },
-    "conpazCamp": { "title": "Campamento Conpaz", "description": "Campamento de formación en paz" },
-    "youthCamp": { "title": "Campamento Juvenil", "description": "Campamento para jóvenes" },
-    "pastorsKidsRetreat": { "title": "Retiro de Hijos de Pastores", "description": "Un espacio para hijos de pastores" },
-    "marriageRetreat": { "title": "Retiro de Matrimonios", "description": "Un espacio para fortalecer el matrimonio" },
-    "menRetreat": { "title": "Retiro de Varones", "description": "Un espacio de formación para hombres" },
-    "prayerShawls": { "title": "Chales de Oración", "description": "Ministerio de oración e intercesión" },
-    "creaccion": { "title": "Creacción", "description": "Programa de creación y acción comunitaria" }
+    "search": {
+    "placeholder": "Buscar...",
+    "noResults": "No se encontraron resultados",
+    "viewAllResults": "Ver todos los resultados ({count})",
+    "resultsFor": "Resultados para \"{query}\"",
+    "items": {
+      "home": { "title": "Inicio", "description": "Vuelve a la página principal" },
+      "history": { "title": "Historia", "description": "Conoce la historia de Centro Shalom" },
+      "vision": { "title": "Visión", "description": "Nuestra visión como comunidad" },
+      "workAreas": { "title": "Áreas de Trabajo", "description": "Las áreas en las que trabajamos" },
+      "team": { "title": "Equipo", "description": "Conoce a nuestro equipo" },
+      "leadersCourse": { "title": "Curso de Líderes", "description": "Formación para líderes de la comunidad" },
+      "conflictTransformation": { "title": "Curso de Transformación de Conflictos", "description": "Herramientas para la resolución de conflictos" },
+      "traumaHealing": { "title": "Curso de Sanidad de Traumas", "description": "Acompañamiento para la sanidad emocional" },
+      "mediation": { "title": "Curso de Mediacción", "description": "Formación en mediación de conflictos" },
+      "conpazCamp": { "title": "Campamento Conpaz", "description": "Campamento de formación en paz" },
+      "youthCamp": { "title": "Campamento Juvenil", "description": "Campamento para jóvenes" },
+      "pastorsKidsRetreat": { "title": "Retiro de Hijos de Pastores", "description": "Un espacio para hijos de pastores" },
+      "marriageRetreat": { "title": "Retiro de Matrimonios", "description": "Un espacio para fortalecer el matrimonio" },
+      "menRetreat": { "title": "Retiro de Varones", "description": "Un espacio de formación para hombres" },
+      "prayerShawls": { "title": "Chales de Oración", "description": "Ministerio de oración e intercesión" },
+      "creaccion": { "title": "Creacción", "description": "Programa de creación y acción comunitaria" }
+    }
+  },
+  "historia": {
+    "heroTitle": "Historia del Centro Shalom",
+    "heroDescription": "Un recorrido por los orígenes y el crecimiento de nuestra comunidad",
+    "body": [
+      "Todo comenzó hace más de dos décadas, cuando un pequeño grupo de personas decidió abrir un espacio de encuentro, formación y sanidad para quienes atravesaban momentos difíciles. Lo que empezó como reuniones informales en una casa, pronto se convirtió en una comunidad con vocación de servicio.",
+      "Con el paso de los años, el Centro Shalom fue ampliando su alcance: primero con talleres de formación, luego con retiros y campamentos, y finalmente consolidando los programas que hoy forman el corazón de nuestro trabajo. Cada etapa estuvo marcada por el mismo propósito: acompañar a las personas en su crecimiento espiritual, emocional y comunitario.",
+      "Hoy, el Centro Shalom sigue creciendo gracias al compromiso de un equipo dedicado y al apoyo de una comunidad que cree en el valor de la formación, la sanidad y el servicio a los demás."
+    ]
   }
-}
 }

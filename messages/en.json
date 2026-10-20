@@ -57,27 +57,37 @@
     "badgeGallery": "◫ Gallery"
   },
   "search": {
-  "placeholder": "Search...",
-  "noResults": "No results found",
-  "viewAllResults": "View all results ({count})",
-  "resultsFor": "Results for \"{query}\"",
-  "items": {
-    "home": { "title": "Home", "description": "Back to the main page" },
-    "history": { "title": "History", "description": "Learn about Centro Shalom's history" },
-    "vision": { "title": "Vision", "description": "Our vision as a community" },
-    "workAreas": { "title": "Work Areas", "description": "The areas we work in" },
-    "team": { "title": "Team", "description": "Meet our team" },
-    "leadersCourse": { "title": "Leaders Course", "description": "Formation for community leaders" },
-    "conflictTransformation": { "title": "Conflict Transformation Course", "description": "Tools for conflict resolution" },
-    "traumaHealing": { "title": "Trauma Healing Course", "description": "Support for emotional healing" },
-    "mediation": { "title": "Mediation Course", "description": "Training in conflict mediation" },
-    "conpazCamp": { "title": "Conpaz Camp", "description": "A peace formation camp" },
-    "youthCamp": { "title": "Youth Camp", "description": "A camp for young people" },
-    "pastorsKidsRetreat": { "title": "Pastors' Kids Retreat", "description": "A space for pastors' children" },
-    "marriageRetreat": { "title": "Marriage Retreat", "description": "A space to strengthen marriage" },
-    "menRetreat": { "title": "Men's Retreat", "description": "A formation space for men" },
-    "prayerShawls": { "title": "Prayer Shawls", "description": "A prayer and intercession ministry" },
-    "creaccion": { "title": "Creaccion", "description": "A creation and community action program" }
+    "placeholder": "Search...",
+    "noResults": "No results found",
+    "viewAllResults": "View all results ({count})",
+    "resultsFor": "Results for \"{query}\"",
+    "items": {
+      "home": { "title": "Home", "description": "Back to the main page" },
+      "history": { "title": "History", "description": "Learn about Centro Shalom's history" },
+      "vision": { "title": "Vision", "description": "Our vision as a community" },
+      "workAreas": { "title": "Work Areas", "description": "The areas we work in" },
+      "team": { "title": "Team", "description": "Meet our team" },
+      "leadersCourse": { "title": "Leaders Course", "description": "Formation for community leaders" },
+      "conflictTransformation": { "title": "Conflict Transformation Course", "description": "Tools for conflict resolution" },
+      "traumaHealing": { "title": "Trauma Healing Course", "description": "Support for emotional healing" },
+      "mediation": { "title": "Mediation Course", "description": "Training in conflict mediation" },
+      "conpazCamp": { "title": "Conpaz Camp", "description": "A peace formation camp" },
+      "youthCamp": { "title": "Youth Camp", "description": "A camp for young people" },
+      "pastorsKidsRetreat": { "title": "Pastors' Kids Retreat", "description": "A space for pastors' children" },
+      "marriageRetreat": { "title": "Marriage Retreat", "description": "A space to strengthen marriage" },
+      "menRetreat": { "title": "Men's Retreat", "description": "A formation space for men" },
+      "prayerShawls": { "title": "Prayer Shawls", "description": "A prayer and intercession ministry" },
+      "creaccion": { "title": "Creaccion", "description": "A creation and community action program" }
+    }
+    
+  },
+  "historia": {
+    "heroTitle": "History of Centro Shalom",
+    "heroDescription": "A journey through the origins and growth of our community",
+    "body": [
+      "It all began over two decades ago, when a small group of people decided to open a space for encounter, formation, and healing for those going through difficult times. What started as informal gatherings in a house soon became a community with a calling to serve.",
+      "Over the years, Centro Shalom expanded its reach: first with formation workshops, then with retreats and camps, and finally consolidating the programs that today form the heart of our work. Every stage was marked by the same purpose: accompanying people in their spiritual, emotional, and community growth.",
+      "Today, Centro Shalom continues to grow thanks to the commitment of a dedicated team and the support of a community that believes in the value of formation, healing, and service to others."
+    ]
   }
-}
 }
