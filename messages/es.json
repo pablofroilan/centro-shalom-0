@@ -196,5 +196,15 @@
       "audience": "Contenido pendiente",
       "body": ["Contenido pendiente"]
     }
+  },
+    "team": {
+    "heroTitle": "Nuestro Equipo",
+    "heroDescription": "Las personas detrás del Centro Shalom",
+    "members": [
+      { "name": "Nombre pendiente", "role": "Cargo pendiente" },
+      { "name": "Nombre pendiente", "role": "Cargo pendiente" },
+      { "name": "Nombre pendiente", "role": "Cargo pendiente" },
+      { "name": "Nombre pendiente", "role": "Cargo pendiente" }
+    ]
   }
 }

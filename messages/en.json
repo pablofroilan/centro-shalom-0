@@ -197,5 +197,16 @@
       "audience": "Content pending",
       "body": ["Content pending"]
     }
+  },
+  "team": {
+    "heroTitle": "Our Team",
+    "heroDescription": "The people behind Centro Shalom",
+    "members": [
+      { "name": "Name pending", "role": "Role pending" },
+      { "name": "Name pending", "role": "Role pending" },
+      { "name": "Name pending", "role": "Role pending" },
+      { "name": "Name pending", "role": "Role pending" }
+    ]
   }
+
 }
