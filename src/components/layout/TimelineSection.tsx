@@ -1,6 +1,6 @@
 import { getLocale } from 'next-intl/server';
 import { getAllEvents } from '@/lib/events';
-import { Locale } from '@/lib/i18n';
+import { Locale } from '@/i18n/routing';
 import Timeline from './Timeline';
 
 export default async function TimelineSection() {

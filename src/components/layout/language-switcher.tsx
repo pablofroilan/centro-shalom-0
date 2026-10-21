@@ -2,7 +2,7 @@
 
 import { usePathname, useRouter } from 'next/navigation'
 import { useLocale } from 'next-intl'
-import { locales } from '@/lib/i18n'
+import { routing } from '@/i18n/routing'
 
 export default function LanguageSwitcher() {
 
@@ -26,7 +26,7 @@ export default function LanguageSwitcher() {
       value={currentLocale}
       onChange={e => switchLanguage(e.target.value)}
     >
-      {locales.map(locale => (
+      {routing.locales.map(locale => (
         <option key={locale} value={locale}>
           {locale.toUpperCase()}
         </option>

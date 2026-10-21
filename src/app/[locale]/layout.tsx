@@ -1,7 +1,5 @@
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer"
-/*import { getDictionary } from "@/lib/getDictionary";
-import { isValidLocale, Locale } from "@/lib/i18n";*/
 import { NextIntlClientProvider } from "next-intl";
 import { notFound } from "next/navigation";
 import { getMessages } from "next-intl/server";

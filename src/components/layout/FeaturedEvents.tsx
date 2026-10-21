@@ -1,5 +1,5 @@
 import { getAllEvents } from "@/lib/events";
-import { Locale } from "@/lib/i18n";
+import { Locale } from "@/i18n/routing";
 
 type Props = {
     locale: Locale

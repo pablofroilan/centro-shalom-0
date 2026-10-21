@@ -1,13 +1,13 @@
 import createMiddleware from 'next-intl/middleware'
-import {locales, defaultLocale} from '@/lib/i18n'
+import { routing } from '@/i18n/routing'
 
 export default createMiddleware({
 
   // idiomas soportados
-  locales,
+  locales: routing.locales,
 
   // idioma por defecto
-  defaultLocale,
+  defaultLocale: routing.defaultLocale,
 
   // detecta idioma automáticamente
   localeDetection: true

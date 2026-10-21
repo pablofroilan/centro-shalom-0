@@ -7,4 +7,6 @@ export const routing = defineRouting({
   localeDetection: true,
 });
 
+export const defaultLocale = routing.defaultLocale;
+
 export type Locale = (typeof routing.locales)[number];

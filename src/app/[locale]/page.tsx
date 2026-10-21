@@ -1,4 +1,3 @@
-//import FeaturedNews from '@/components/layout/FeaturedNews';
 import InstagramFeed from '@/components/layout/InstagramFeed';
 import HeroVideo from '@/components/layout/HeroVideo';
 import Stats from '@/components/layout/Stats';
@@ -19,7 +18,6 @@ export default async function Home({
   return (
     <>
       <HeroVideo />
-      {/*<FeaturedNews />*/}
       <InstagramFeed limit={6} />
       <Stats />
       <TimelineSection />
