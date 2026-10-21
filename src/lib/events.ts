@@ -63,7 +63,7 @@ export type Event = {
   title: string;
   date: string;
   location: string;
-  description: string;
+  description?: string;
   image?: string;
   content: React.ReactNode;
 };

@@ -9,7 +9,7 @@
     "ariaGoHome": "Ir al inicio",
     "about_items": {
       "history": "Historia",
-      "vision": "Visión",
+      "vision": "Misión y Visión",
       "workAreas": "Áreas de Trabajo",
       "team": "Equipo"
     },
@@ -38,6 +38,9 @@
   },
   "timeline": {
     "title": "Fechas Importantes"
+  },
+  "historyTimeline": {
+    "title": "Hitos Históricos"
   },
   "languageSwitcher": {
     "label": "Cambiar idioma",
@@ -91,12 +94,12 @@
     ]
   },
   "vision": {
-    "heroTitle": "Nuestra Visión",
+    "heroTitle": "Nuestra Misión y Visión",
     "heroDescription": "Hacia dónde caminamos como comunidad",
     "body": [
-      "Soñamos con ser una comunidad de referencia en formación, sanidad y acompañamiento espiritual, donde cada persona encuentre un espacio seguro para crecer y restaurarse.",
-      "Creemos en el poder transformador de la comunidad: cuando las personas se acompañan unas a otras con amor y verdad, el cambio profundo se vuelve posible. Por eso trabajamos para que cada programa, retiro y encuentro sea una puerta hacia esa transformación.",
-      "Nuestra visión es seguir extendiendo este trabajo más allá de nuestras fronteras, llevando esperanza y herramientas concretas a cada vez más personas y comunidades que lo necesiten."
+      "El Centro Shalom de la Iglesia Pentecostal de Chile será un lugar de reencuentro con Dios, nosotros mismos, otros y la naturaleza.",
+      "Nuestra misión es crear un espacio seguro por medio del aprendizaje para la transformación para facilitar la educación por la paz, la educación ambiental y el desarrollo espiritual en forma integral, fortaleciendo así la dignidad y la resiliencia en individuos y comunidades dentro de la Iglesia Pentecostal de Chile y en la sociedad a nivel nacional e internacional.",
+      "Nuestros valores institucionales son: Fe, creer en Dios, en lo mejor de las personas y en los procesos restaurativos; Dignidad, el valor inherente de cada persona como creación de Dios; Espacio Seguro, el compromiso de crear, respetar y cuidar un pacto comunitario; Creatividad, la expresión de aliento de Dios en individuos y grupos; Transformación, la invitación a la sanidad y el desarrollo integral de personas, grupos y sistemas."
     ]
   },
   "programs": {
@@ -212,10 +215,14 @@
     "heroTitle": "Áreas de Trabajo",
     "heroDescription": "Los distintos frentes en los que servimos a nuestra comunidad",
     "areas": [
-      { "title": "Área pendiente", "description": "Descripción pendiente" },
-      { "title": "Área pendiente", "description": "Descripción pendiente" },
-      { "title": "Área pendiente", "description": "Descripción pendiente" },
-      { "title": "Área pendiente", "description": "Descripción pendiente" }
+      { "title": "Educación Cristiana", "description": "Promover el crecimiento espiritual de cada participante por medio de las disciplinas cristianas tales como el Estudio Biblico, la oración y la bitácora para que, desde una relación rica y profunda con Dios, fluya el deseo de transforma su familia, iglesia y comunidad." },
+      { "title": "Educación por la Paz", "description": "Fomentar procesos sustentables de la paz integral por medio de la sanidad de traumas y transformación de conflictos que equilibren la justicia, misericordia y dignidad." },
+      { "title": "Educación Ambiental", "description": "Abrir espacios educativos para integrar a las personas al medio natural propiciando un profundo compromiso con el cuidado ambiental y promoviendo la sanidad de la relación con la creación de Dios." },
+      { "title": "Salud y Seguridad", "description": "Generar espacios seguros que fomenten la salud integral: cuerpo, mente, espíritu y social de los participantes y equipo pedagógico." },
+      { "title": "Capacitación", "description": "Capacitar al equipo pedagógico en todas las áreas fundamentales del Centro Shalom para que por medio de su crecimiento y cuidado personal tengan las herramientas necesarias para construir el espacio seguro para la transformación y el desarrollo integral con los participantes y grupos."},
+      { "title": "Delegaciones Internacionales y Pasantías", "description": "Crear una red que promueva el Shalom de Dios por medio de encuentros y pasantías interculturales e internacionales para propiciar a nivel personal, comunitario y estructural la sanidad de relaciones y el intercambio de experiencias y nuevos aprendizajes."},
+      { "title": "Arte y Creatividad", "description": "Difundir la imagen corporativa del Centro Shalom en las redes sociales a nivel eclesiástico, nacional e internacional. crear materiales de promoción para los programas y actividades del Centro Shalom, diseñar y producir los materiales pedagógicos y audiovisuales y programar actividades que fomenten la paz por medio de las diversas expresiones artísticas."},
+      { "title": "Administración y Organización", "description": "Instaurar y mantener una institución confiable, transparente y organizada que esté al servicio de nuestra iglesia y comunidad en general, entregando información clara y fidedigna y logrando contribuir a la toma de decisiones, a la valoración del equipo y a la proyección hacia el futuro."}
     ]
   }
-}
+} 

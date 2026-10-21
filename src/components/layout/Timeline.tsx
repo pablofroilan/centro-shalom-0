@@ -12,11 +12,16 @@ export default function Timeline({ events }: Props) {
   const t = useTranslations('timeline');
 
   return (
-    <section className="py-20">
+    // El padding horizontal va en la section (no en el contenedor de la línea)
+    // para que la línea y los puntos se alineen con el mismo borde.
+    <section className="py-20 px-4">
       <h2 className="text-3xl font-bold text-center mb-16">{t('title')}</h2>
+
       <div className="relative max-w-5xl mx-auto">
-        <div className="absolute left-1/2 top-0 w-[2px] h-full bg-gray-300 transform -translate-x-1/2" />
-        <div className="space-y-16">
+        {/* Línea: a la izquierda en mobile, al centro desde md */}
+        <div className="absolute left-4 md:left-1/2 top-0 w-[2px] h-full bg-gray-300 -translate-x-1/2" />
+
+        <div className="space-y-12 md:space-y-16">
           {events.map((event, index) => (
             <TimelineItem
               key={event.slug}

@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import PageHero from '@/components/layout/PageHero';
 import { createMetadataFromNamespace } from '@/lib/seo';
+import HistoryTimelineSection from '@/components/layout/HistoryTimelineSection';
 
 export async function generateMetadata({ params }: Props) {
   const { locale } = await params;
@@ -40,6 +41,7 @@ export default async function HistoriaPage({ params }: Props) {
             </p>
           ))}
         </div>
+        <HistoryTimelineSection />
       </div>
     </>
   );
