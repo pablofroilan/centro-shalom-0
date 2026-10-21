@@ -3,7 +3,7 @@ import path from 'path';
 import matter from 'gray-matter';
 import { compileMDX } from 'next-mdx-remote/rsc';
 import { z } from 'zod';
-import { Locale } from './i18n';
+import { Locale } from '@/i18n/routing';
 
 const eventsDir = path.join(process.cwd(), 'content/events');
 
