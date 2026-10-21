@@ -57,6 +57,7 @@
     "badgeGallery": "◫ Gallery"
   },
   "search": {
+    "title": "Search",
     "placeholder": "Search...",
     "noResults": "No results found",
     "viewAllResults": "View all results ({count})",

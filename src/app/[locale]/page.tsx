@@ -22,10 +22,10 @@ export default async function Home({
       <Stats />
       <TimelineSection />
       {/*<FeaturedEvents /> */}
-      <main className="px-6 py-16 max-w-6xl mx-auto">
+      <div className="px-6 py-16 max-w-6xl mx-auto">
         <h2 className="text-3xl font-bold mb-6">{t('title')}</h2>
         <p className="text-gray-600">{t('description')}</p>
-      </main>
+      </div>
     </>
   );
 }

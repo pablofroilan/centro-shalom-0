@@ -2,6 +2,17 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { buildSearchItems, filterSearchItems } from '@/lib/search-index';
 import Image from 'next/image';
+import type { Metadata } from 'next';
+
+export async function generateMetadata({ params }: Pick<Props, 'params'>): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: 'search' });
+
+  return {
+    title: t('title'),
+    robots: { index: false, follow: true },
+  };
+}
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -22,7 +33,7 @@ export default async function SearchPage({ params, searchParams }: Props) {
 
   return (
     // pt-32 compensa el navbar fixed, ya que esta página no tiene hero
-    <main className=" min-h-screen px-6 py-16 pt-48 md:px-12 lg:px-24">
+    <div className=" min-h-screen px-6 py-16 pt-48 md:px-12 lg:px-24">
         {/* Imagen de fondo */}
       <Image
         src="/images/bienvenida.png"
@@ -59,6 +70,6 @@ export default async function SearchPage({ params, searchParams }: Props) {
           ))}
         </ul>
       </div>
-    </main>
+    </div>
   );
 }

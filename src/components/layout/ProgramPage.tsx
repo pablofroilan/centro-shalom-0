@@ -40,7 +40,7 @@ export default function ProgramPage({
     <>
       <PageHero title={heroTitle} description={heroDescription} image={image} />
 
-      <main className="px-6 py-20 max-w-4xl mx-auto">
+      <div className="px-6 py-20 max-w-4xl mx-auto">
         {/* ========================= */}
         {/* FICHA DE DETALLES */}
         {/* ========================= */}
@@ -77,7 +77,7 @@ export default function ProgramPage({
             {labels.cta}
           </a>
         </div>
-      </main>
+      </div>
     </>
   );
 }

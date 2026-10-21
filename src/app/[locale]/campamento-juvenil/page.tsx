@@ -1,7 +1,18 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import ProgramPage from '@/components/layout/ProgramPage';
+import { createMetadataFromNamespace } from '@/lib/seo';
+
 
 type Props = { params: Promise<{ locale: string }> };
+
+export async function generateMetadata({ params }: Props) {
+  const { locale } = await params;
+  return createMetadataFromNamespace({
+    locale,
+    path: '/campamento-juvenil',
+    namespace: 'programs.youthCamp',
+  });
+}
 
 export default async function Page({ params }: Props) {
   const { locale } = await params;

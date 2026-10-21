@@ -1,5 +1,15 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import PageHero from '@/components/layout/PageHero';
+import { createMetadataFromNamespace } from '@/lib/seo';
+
+export async function generateMetadata({ params }: Props) {
+  const { locale } = await params;
+  return createMetadataFromNamespace({
+    locale,
+    path: '/vision',
+    namespace: 'vision',
+  });
+}
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -20,7 +30,7 @@ export default async function VisionPage({ params }: Props) {
         image="/images/bienvenida.png"
       />
 
-      <main className="px-6 py-20 max-w-3xl mx-auto">
+      <div className="px-6 py-20 max-w-3xl mx-auto">
         <div className="space-y-6">
           {paragraphs.map((paragraph, i) => (
             <p key={i} className="text-gray-700 text-lg leading-relaxed">
@@ -28,7 +38,7 @@ export default async function VisionPage({ params }: Props) {
             </p>
           ))}
         </div>
-      </main>
+      </div>
     </>
   );
 }
