@@ -225,6 +225,20 @@
       { "title": "Art and Creativity", "description": "To promote artistic expression and creativity as means of communicating the message of God's Shalom and fostering a sense of community and belonging." },
       { "title": "Administration and Organization", "description": "To instaurate and maintain a reliable, transparent, and well-organized institution that serves our church and community at large, providing clear and trustworthy information and contributing to decision-making, team valuation, and future projection." }
     ]
+  },
+  "stats": {
+    "years": "Years of service",
+    "members": "Active members",
+    "events": "Events held",
+    "communities": "Communities impacted"
+  },
+  "footer": {
+    "description": "A Christian community focused on spiritual growth.",
+    "navigation": "Navigation",
+    "blog": "Blog",
+    "events": "Events",
+    "contact": "Contact",
+    "copyright": "© {year} Shalom Center"
   }
 
 }

@@ -1,41 +1,60 @@
-export default function Footer() {
+import { getTranslations } from 'next-intl/server';
+import { Link } from '@/i18n/navigation';
+
+export default async function Footer() {
+  const t = await getTranslations('footer');
+  const hero = await getTranslations('hero');
+  const nav = await getTranslations('nav');
+
+  // Como string, para que next-intl no le aplique separador de miles
+  const year = String(new Date().getFullYear());
+
   return (
     <footer className="bg-black text-white py-12">
-
       <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8">
-
         {/* Columna 1 */}
         <div>
-          <h3 className="font-bold mb-2">Centro Shalom</h3>
-          <p className="text-sm opacity-70">
-            Comunidad cristiana enfocada en crecimiento espiritual.
-          </p>
+          <h3 className="font-bold mb-2">{hero('title')}</h3>
+          <p className="text-sm opacity-70">{t('description')}</p>
         </div>
 
         {/* Columna 2 */}
         <div>
-          <h4 className="font-semibold mb-2">Navegación</h4>
+          <h4 className="font-semibold mb-2">{t('navigation')}</h4>
           <ul className="space-y-1 text-sm">
-            <li>Inicio</li>
-            <li>Blog</li>
-            <li>Eventos</li>
+            <li>
+              <Link
+                href="/"
+                className="opacity-80 hover:opacity-100 transition-opacity"
+              >
+                {nav('home')}
+              </Link>
+            </li>
+            {/* Blog y Eventos siguen como texto: todavía no hay páginas
+                terminadas a las que enlazar. Cuando existan, se envuelven
+                en <Link href="/blog"> igual que Inicio. */}
+            <li>{t('blog')}</li>
+            <li>{t('events')}</li>
           </ul>
         </div>
 
         {/* Columna 3 */}
         <div>
-          <h4 className="font-semibold mb-2">Contacto</h4>
+          <h4 className="font-semibold mb-2">{t('contact')}</h4>
           <p className="text-sm">
-            contacto@centroshalom.cl
+            <a
+              href="mailto:contacto@centroshalom.cl"
+              className="hover:underline"
+            >
+              contacto@centroshalom.cl
+            </a>
           </p>
         </div>
-
       </div>
 
       <div className="text-center text-xs mt-8 opacity-50">
-        © 2026 Centro Shalom
+        {t('copyright', { year })}
       </div>
-
     </footer>
   );
 }

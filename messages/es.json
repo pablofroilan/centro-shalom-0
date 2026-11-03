@@ -224,5 +224,19 @@
       { "title": "Arte y Creatividad", "description": "Difundir la imagen corporativa del Centro Shalom en las redes sociales a nivel eclesiástico, nacional e internacional. crear materiales de promoción para los programas y actividades del Centro Shalom, diseñar y producir los materiales pedagógicos y audiovisuales y programar actividades que fomenten la paz por medio de las diversas expresiones artísticas."},
       { "title": "Administración y Organización", "description": "Instaurar y mantener una institución confiable, transparente y organizada que esté al servicio de nuestra iglesia y comunidad en general, entregando información clara y fidedigna y logrando contribuir a la toma de decisiones, a la valoración del equipo y a la proyección hacia el futuro."}
     ]
+  },
+  "stats": {
+    "years": "Años de servicio",
+    "members": "Miembros activos",
+    "events": "Eventos realizados",
+    "communities": "Comunidades impactadas"
+  },
+  "footer": {
+    "description": "Comunidad cristiana enfocada en crecimiento espiritual.",
+    "navigation": "Navegación",
+    "blog": "Blog",
+    "events": "Eventos",
+    "contact": "Contacto",
+    "copyright": "© {year} Centro Shalom"
   }
 } 
