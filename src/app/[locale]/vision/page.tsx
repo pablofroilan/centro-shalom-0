@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import PageHero from '@/components/layout/PageHero';
 import { createMetadataFromNamespace } from '@/lib/seo';
+import InlineMarkdown from '@/components/layout/InlineMarkdown';
 
 export async function generateMetadata({ params }: Props) {
   const { locale } = await params;
@@ -34,7 +35,7 @@ export default async function VisionPage({ params }: Props) {
         <div className="space-y-6">
           {paragraphs.map((paragraph, i) => (
             <p key={i} className="text-gray-700 text-lg leading-relaxed">
-              {paragraph}
+              <InlineMarkdown>{paragraph}</InlineMarkdown>
             </p>
           ))}
         </div>
