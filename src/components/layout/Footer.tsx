@@ -30,11 +30,7 @@ export default async function Footer() {
                 {nav('home')}
               </Link>
             </li>
-            {/* Blog y Eventos siguen como texto: todavía no hay páginas
-                terminadas a las que enlazar. Cuando existan, se envuelven
-                en <Link href="/blog"> igual que Inicio. */}
-            <li>{t('blog')}</li>
-            <li>{t('events')}</li>
+            
           </ul>
         </div>
 
