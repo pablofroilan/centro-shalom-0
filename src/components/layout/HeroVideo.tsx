@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from 'react';
 import { useTranslations } from 'next-intl';
+import { Link } from '@/i18n/navigation';
 
 export default function HeroVideo() {
   const t = useTranslations('hero');
@@ -61,9 +62,12 @@ export default function HeroVideo() {
         <p className="max-w-2xl text-lg md:text-xl text-gray-200">
           {t('subtitle')}
         </p>
-        <button className="mt-8 bg-blue-600 hover:bg-blue-700 transition px-6 py-3 rounded-md font-semibold">
+        <Link
+          href="/historia"
+          className="mt-8 bg-blue-600 hover:bg-blue-700 transition px-6 py-3 rounded-md font-semibold"
+        >
           {t('button')}
-        </button>
+        </Link>
       </div>
     </section>
   );
