@@ -1,11 +1,9 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
-import { useTranslations } from 'next-intl';
-import { Link } from '@/i18n/navigation';
+import Image from 'next/image';
 
 export default function HeroVideo() {
-  const t = useTranslations('hero');
   const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
@@ -57,17 +55,17 @@ export default function HeroVideo() {
 
       <div className="absolute inset-0 bg-black/60 -z-10" />
 
-      <div className="relative z-10 flex flex-col items-center justify-center h-full text-white text-center px-6">
-        <h1 className="text-4xl md:text-6xl font-bold mb-6">{t('title')}</h1>
-        <p className="max-w-2xl text-lg md:text-xl text-gray-200">
-          {t('subtitle')}
-        </p>
-        <Link
-          href="/historia"
-          className="mt-8 bg-blue-600 hover:bg-blue-700 transition px-6 py-3 rounded-md font-semibold"
-        >
-          {t('button')}
-        </Link>
+      <div className="relative z-10 flex h-full w-full items-center justify-center px-6">
+        <div className="w-[min(76vw,560px)] rounded-2xl bg-white/95 p-3 shadow-2xl backdrop-blur-sm sm:p-5">
+          <Image
+            src="/logo/Logo.png"
+            alt="Centro Shalom — Un Lugar de Reencuentro"
+            width={2550}
+            height={2364}
+            priority
+            className="h-auto w-full"
+          />
+        </div>
       </div>
     </section>
   );
