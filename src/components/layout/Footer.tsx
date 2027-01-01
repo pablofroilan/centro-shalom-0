@@ -9,32 +9,38 @@ export default async function Footer() {
   // Como string, para que next-intl no le aplique separador de miles
   const year = String(new Date().getFullYear());
 
+  const links = [
+    { href: '/', label: nav('home') },
+    { href: '/historia', label: nav('about_items.history') },
+    { href: '/vision', label: nav('about_items.vision') },
+    { href: '/areas-de-trabajo', label: nav('about_items.workAreas') },
+    { href: '/equipo', label: nav('about_items.team') },
+  ] as const;
+
   return (
     <footer className="bg-black text-white py-12">
       <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8">
-        {/* Columna 1 */}
         <div>
           <h3 className="font-bold mb-2">{hero('title')}</h3>
           <p className="text-sm opacity-70">{t('description')}</p>
         </div>
 
-        {/* Columna 2 */}
         <div>
           <h4 className="font-semibold mb-2">{t('navigation')}</h4>
           <ul className="space-y-1 text-sm">
-            <li>
-              <Link
-                href="/"
-                className="opacity-80 hover:opacity-100 transition-opacity"
-              >
-                {nav('home')}
-              </Link>
-            </li>
-            
+            {links.map((link) => (
+              <li key={link.href}>
+                <Link
+                  href={link.href}
+                  className="opacity-80 hover:opacity-100 transition-opacity"
+                >
+                  {link.label}
+                </Link>
+              </li>
+            ))}
           </ul>
         </div>
 
-        {/* Columna 3 */}
         <div>
           <h4 className="font-semibold mb-2">{t('contact')}</h4>
           <p className="text-sm">
