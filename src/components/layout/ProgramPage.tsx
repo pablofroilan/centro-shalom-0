@@ -28,7 +28,7 @@ export default function ProgramPage({
   audience,
   body,
   labels,
-  ctaHref = '/contacto',
+  ctaHref = 'mailto:contacto@centroshalom.cl',
 }: Props) {
   const details = [
     { label: labels.duration, value: duration },
@@ -41,9 +41,6 @@ export default function ProgramPage({
       <PageHero title={heroTitle} description={heroDescription} image={image} />
 
       <div className="px-6 py-20 max-w-4xl mx-auto">
-        {/* ========================= */}
-        {/* FICHA DE DETALLES */}
-        {/* ========================= */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-16 bg-gray-50 rounded-xl p-6 sm:p-8">
           {details.map((item) => (
             <div key={item.label}>
@@ -55,9 +52,6 @@ export default function ProgramPage({
           ))}
         </div>
 
-        {/* ========================= */}
-        {/* DESCRIPCIÓN */}
-        {/* ========================= */}
         <div className="space-y-6 max-w-3xl mx-auto mb-16">
           {body.map((paragraph, i) => (
             <p key={i} className="text-gray-700 text-lg leading-relaxed">
@@ -66,9 +60,6 @@ export default function ProgramPage({
           ))}
         </div>
 
-        {/* ========================= */}
-        {/* CTA */}
-        {/* ========================= */}
         <div className="text-center">
           <a
             href={ctaHref}
