@@ -28,6 +28,8 @@
     }
   },
   "hero": {
+    "wordmark": "CENTRO SHALOM",
+    "motto": "Un lugar de reencuentro",
     "title": "Centro Shalom",
     "subtitle": "Un lugar de formación, comunidad y crecimiento espiritual",
     "button": "Conoce más"

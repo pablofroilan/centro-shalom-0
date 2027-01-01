@@ -28,6 +28,8 @@
     }
   },
   "hero": {
+    "wordmark": "SHALOM CENTER",
+    "motto": "A gathering place",
     "title": "Shalom Center",
     "subtitle": "A place for formation, community and spiritual growth",
     "button": "Learn more"
