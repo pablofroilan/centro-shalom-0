@@ -227,10 +227,31 @@
     }
   },
     "team": {
-      "heroTitle": "Nuestro Equipo",
-      "heroDescription": "Las personas detrás del Centro Shalom",
-      "empty": "Pronto compartiremos la información de nuestro equipo.",
-      "members": []
+      "heroTitle": "Nuestro equipo",
+      "heroDescription": "Una comunidad al servicio del encuentro y la transformación",
+      "photoAlt": "Equipo del Centro Shalom",
+      "memberCount": "{count, plural, one {# integrante} other {# integrantes}}",
+      "introTitle": "Una labor compartida",
+      "intro": "El equipo del Centro Shalom acompaña experiencias de formación, convivencia y crecimiento espiritual. Sus integrantes colaboran desde distintas funciones para crear espacios de encuentro, cuidado y aprendizaje al servicio de la comunidad.",
+      "rolesTitle": "Nuestros roles",
+      "roles": [
+        {
+          "title": "Directora",
+          "description": "Coordina la labor del centro y acompaña al equipo en el desarrollo de sus actividades."
+        },
+        {
+          "title": "Facilitadores",
+          "description": "Guían las experiencias de aprendizaje y acompañan la participación de los grupos."
+        },
+        {
+          "title": "Motivadores",
+          "description": "Animan la participación, la convivencia y el compromiso de quienes forman parte de las actividades."
+        },
+        {
+          "title": "Apoyadores",
+          "description": "Colaboran en las tareas prácticas que permiten preparar y desarrollar las actividades del centro."
+        }
+      ]
     },
   "workAreas": {
     "heroTitle": "Áreas de Trabajo",
