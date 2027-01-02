@@ -2,7 +2,10 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import PageHero from '@/components/layout/PageHero';
 import { createMetadataFromNamespace } from '@/lib/seo';
 import HistoryTimelineSection from '@/components/layout/HistoryTimelineSection';
-import InlineMarkdown from '@/components/layout/InlineMarkdown';
+
+type Props = {
+  params: Promise<{ locale: string }>;
+};
 
 export async function generateMetadata({ params }: Props) {
   const { locale } = await params;
@@ -13,17 +16,11 @@ export async function generateMetadata({ params }: Props) {
   });
 }
 
-type Props = {
-  params: Promise<{ locale: string }>;
-};
-
 export default async function HistoriaPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
 
   const t = await getTranslations('historia');
-  // Next-intl no tiene un helper directo para traer un array del JSON,
-  // así que usamos t.raw() para traerlo tal cual está en el diccionario.
   const paragraphs = t.raw('body') as string[];
 
   return (
@@ -34,16 +31,19 @@ export default async function HistoriaPage({ params }: Props) {
         image="/images/bienvenida.png"
       />
 
-      <div className="px-6 py-20 max-w-3xl mx-auto">
+      <section aria-labelledby="history-introduction" className="px-6 py-16 max-w-3xl mx-auto">
+        <h2 id="history-introduction" className="text-3xl font-bold mb-6">
+          {t('introTitle')}
+        </h2>
         <div className="space-y-6">
           {paragraphs.map((paragraph, i) => (
             <p key={i} className="text-gray-700 text-lg leading-relaxed">
-              <InlineMarkdown>{paragraph}</InlineMarkdown>
+              {paragraph}
             </p>
           ))}
         </div>
-        <HistoryTimelineSection />
-      </div>
+      </section>
+      <HistoryTimelineSection />
     </>
   );
 }
