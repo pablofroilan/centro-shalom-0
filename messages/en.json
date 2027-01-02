@@ -133,98 +133,120 @@
       "duration": "Duration",
       "modality": "Format",
       "audience": "Who it's for",
-      "cta": "I want to enroll"
+      "cta": "Ask about this program"
     },
     "leadersCourse": {
       "heroTitle": "Leaders Course",
       "heroDescription": "Comprehensive formation for those who guide and accompany others",
-      "duration": "4 days",
+      "duration": "",
       "modality": "In-person, at Centro Shalom",
       "audience": "Ministry leaders and those preparing to lead",
       "body": [
-        "The Leaders Course is a formation space designed for those already in a leadership role in their community, or preparing to take one on. Over eight weeks, we work through practical tools for accompaniment, communication, and self-care, alongside the foundations of purposeful leadership.",
-        "Each session combines teaching, group dynamics, and personal reflection, so that what's learned becomes integrated both practically and spiritually."
+        "The Leaders Course is a learning space for people who lead or are preparing to lead in their communities. It explores practical tools for accompaniment, communication, self-care, and leadership with purpose.",
+        "Teaching, group activities, and personal reflection help connect learning with practice and spiritual life."
       ]
     },
     "conflictTransformation": {
       "heroTitle": "Conflict Transformation Course",
-      "heroDescription": "Content pending",
-      "duration": "Content pending",
-      "modality": "Content pending",
-      "audience": "Content pending",
-      "body": ["Content pending"]
+      "heroDescription": "Tools for understanding and transforming conflict",
+      "duration": "",
+      "modality": "",
+      "audience": "",
+      "body": [
+        "The course invites participants to reflect on conflict and explore ways to address it through listening, dialogue, and the search for solutions that respect human dignity.",
+        "The training connects with education for peace and the care of relationships in the community."
+      ]
     },
     "traumaHealing": {
       "heroTitle": "Trauma Healing Course",
-      "heroDescription": "Content pending",
-      "duration": "Content pending",
-      "modality": "Content pending",
-      "audience": "Content pending",
-      "body": ["Content pending"]
+      "heroDescription": "Formation for accompanying healing and resilience",
+      "duration": "",
+      "modality": "",
+      "audience": "",
+      "body": [
+        "This learning space explores how to accompany people and communities after difficult experiences. It highlights listening, care, and supportive relationships.",
+        "Contact the center for the approach and details of each gathering."
+      ]
     },
     "mediation": {
       "heroTitle": "Mediation Course",
-      "heroDescription": "Content pending",
-      "duration": "Content pending",
-      "modality": "Content pending",
-      "audience": "Content pending",
-      "body": ["Content pending"]
+      "heroDescription": "Dialogue and mediation in community",
+      "duration": "",
+      "modality": "",
+      "audience": "",
+      "body": [
+        "Mediacción introduces mediation as a way to facilitate dialogue when disagreements arise. The course focuses on listening to different perspectives and seeking respectful agreements."
+      ]
     },
     "conpazCamp": {
       "heroTitle": "Conpaz Camp",
-      "heroDescription": "Content pending",
-      "duration": "Content pending",
-      "modality": "Content pending",
-      "audience": "Content pending",
-      "body": ["Content pending"]
+      "heroDescription": "Intercultural encounters and peace education",
+      "duration": "",
+      "modality": "",
+      "audience": "",
+      "body": [
+        "CONPAZ has a history of bringing together young people from Chile and delegations from other countries. The camp has encouraged shared life, cultural exchange, and relationships rooted in peacebuilding."
+      ]
     },
     "youthCamp": {
       "heroTitle": "Youth Camp",
-      "heroDescription": "Content pending",
-      "duration": "Content pending",
-      "modality": "Content pending",
-      "audience": "Content pending",
-      "body": ["Content pending"]
+      "heroDescription": "Community and growth for young people",
+      "duration": "",
+      "modality": "",
+      "audience": "",
+      "body": [
+        "The youth camp provides a setting to explore faith, shared life, and personal growth. It invites participants to share experiences and recognize the value of each person in the community."
+      ]
     },
     "pastorsKidsRetreat": {
       "heroTitle": "Pastors' Kids Retreat",
-      "heroDescription": "Content pending",
-      "duration": "Content pending",
-      "modality": "Content pending",
-      "audience": "Content pending",
-      "body": ["Content pending"]
+      "heroDescription": "A gathering place for pastors’ children",
+      "duration": "",
+      "modality": "",
+      "audience": "",
+      "body": [
+        "The retreat invites pastors’ children to meet others who share similar experiences. It offers an opportunity to reflect on identity, faith, and life in community."
+      ]
     },
     "marriageRetreat": {
       "heroTitle": "Marriage Retreat",
-      "heroDescription": "Content pending",
-      "duration": "Content pending",
-      "modality": "Content pending",
-      "audience": "Content pending",
-      "body": ["Content pending"]
+      "heroDescription": "Time for reflection as a couple",
+      "duration": "",
+      "modality": "",
+      "audience": "",
+      "body": [
+        "The marriage retreat offers time to talk about life as a couple, communication, and mutual care. Reflection rooted in faith can help couples recognize and strengthen their shared commitment."
+      ]
     },
     "menRetreat": {
       "heroTitle": "Men's Retreat",
-      "heroDescription": "Content pending",
-      "duration": "Content pending",
-      "modality": "Content pending",
-      "audience": "Content pending",
-      "body": ["Content pending"]
+      "heroDescription": "Reflection and fellowship for men",
+      "duration": "",
+      "modality": "",
+      "audience": "",
+      "body": [
+        "The men’s retreat invites participants to share experiences and reflect on faith, relationships, and community life. It aims to support mutual accompaniment and personal growth."
+      ]
     },
     "prayerShawls": {
       "heroTitle": "Prayer Shawls",
-      "heroDescription": "Content pending",
-      "duration": "Content pending",
-      "modality": "Content pending",
-      "audience": "Content pending",
-      "body": ["Content pending"]
+      "heroDescription": "Prayer and intercession in community",
+      "duration": "",
+      "modality": "",
+      "audience": "",
+      "body": [
+        "The prayer shawl ministry connects prayer and intercession with caring for others. The shawls offer a tangible expression of the community’s care and presence."
+      ]
     },
     "creaccion": {
       "heroTitle": "Creaccion",
-      "heroDescription": "Content pending",
-      "duration": "Content pending",
-      "modality": "Content pending",
-      "audience": "Content pending",
-      "body": ["Content pending"]
+      "heroDescription": "Creativity and environmental education",
+      "duration": "",
+      "modality": "",
+      "audience": "",
+      "body": [
+        "Creacción connects creativity with learning about the natural environment. The proposal invites participants to appreciate creation, care for the environment, and share that commitment in community."
+      ]
     }
   },
   "team": {
