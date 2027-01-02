@@ -42,7 +42,8 @@
     "title": "Important Dates"
   },
   "historyTimeline": {
-    "title": "Historical Milestones"
+    "title": "Historical Milestones",
+    "count": "{count, plural, one {# milestone} other {# milestones}}"
   },
   "languageSwitcher": {
     "label": "Switch language",
@@ -90,19 +91,41 @@
   "historia": {
     "heroTitle": "History of Centro Shalom",
     "heroDescription": "A journey through the origins and growth of our community",
+    "introTitle": "The beginnings",
     "body": [
-      "It all began over two decades ago, when a small group of people decided to open a space for encounter, formation, and healing for those going through difficult times. What started as informal gatherings in a house soon became a community with a calling to serve.",
-      "Over the years, Centro Shalom expanded its reach: first with formation workshops, then with retreats and camps, and finally consolidating the programs that today form the heart of our work. Every stage was marked by the same purpose: accompanying people in their spiritual, emotional, and community growth.",
-      "Today, Centro Shalom continues to grow thanks to the commitment of a dedicated team and the support of a community that believes in the value of formation, healing, and service to others."
+      "The Shalom Center project took shape in 2000, when Bishop Ulises Muñoz and Sister Elena Huegel presented the initial proposal to Pastor David Vargas of Global Ministries. That year, discussions began with the National Directorate of the Pentecostal Church of Chile. The project was presented to the National Assembly of Pastors in February 2001.",
+      "In 2001, the start-up committee visited several sites and selected the land in Vilches Alto. That same year, the Ohio Region of the Christian Church (Disciples of Christ) gave an offering toward the purchase of the land. The milestones below trace the center’s development over the years."
     ]
   },
   "vision": {
     "heroTitle": "Our Mission and Vision",
     "heroDescription": "Where we are headed as a community",
-    "body": [
-      "The Shalom Center of the Pentecostal Church of Chile will be a place of encounter with God, ourselves, others, and nature.",
-      "Our mission is to create a safe space through learning for transformation, facilitating education for peace, environmental education, and spiritual development in an integral way, thus strengthening dignity and resilience in individuals and communities within the Pentecostal Church of Chile and in society at the national and international levels.",
-      "Our values are: Faith, believing in God, in the best of people, and in restorative processes; Dignity, the inherent value of each person as God's creation; Safe Space, the commitment to create, respect, and care for a community pact; Creativity, the expression of God's breath in individuals and groups; Transformation, the invitation to healing and integral development of people, groups, and systems."
+    "visionTitle": "Vision",
+    "visionStatement": "The Shalom Center of the Pentecostal Church of Chile will be a place of encounter with God, ourselves, others, and nature.",
+    "missionTitle": "Mission",
+    "missionStatement": "Our mission is to create a safe space through learning for transformation, facilitating education for peace, environmental education, and spiritual development in an integral way, thus strengthening dignity and resilience in individuals and communities within the Pentecostal Church of Chile and in society at the national and international levels.",
+    "valuesTitle": "Institutional Values",
+    "values": [
+      {
+        "title": "Faith",
+        "description": "Believing in God, in the best of people, and in restorative processes."
+      },
+      {
+        "title": "Dignity",
+        "description": "Recognizing the inherent value of each person as God's creation."
+      },
+      {
+        "title": "Safe Space",
+        "description": "Creating, respecting, and caring for a community covenant."
+      },
+      {
+        "title": "Creativity",
+        "description": "The expression of God's breath in individuals and groups."
+      },
+      {
+        "title": "Transformation",
+        "description": "The invitation to healing and integral development of people, groups, and systems."
+      }
     ]
   },
   "programs": {
@@ -205,27 +228,68 @@
     }
   },
   "team": {
-    "heroTitle": "Our Team",
-    "heroDescription": "The people behind Shalom Center",
-    "members": [
-      { "name": "Name pending", "role": "Role pending" },
-      { "name": "Name pending", "role": "Role pending" },
-      { "name": "Name pending", "role": "Role pending" },
-      { "name": "Name pending", "role": "Role pending" }
+    "heroTitle": "Our team",
+    "heroDescription": "A community serving encounter and transformation",
+    "photoAlt": "The Shalom Center team",
+    "memberCount": "{count, plural, one {# team member} other {# team members}}",
+    "introTitle": "A shared commitment",
+    "intro": "The Shalom Center team supports experiences of learning, community life, and spiritual growth. Its members work together in different roles to create spaces for encounter, care, and learning in service of the community.",
+    "rolesTitle": "Our roles",
+    "roles": [
+      {
+        "title": "Director",
+        "description": "Coordinates the center's work and supports the team in developing its activities."
+      },
+      {
+        "title": "Facilitators",
+        "description": "Guide learning experiences and support the participation of groups."
+      },
+      {
+        "title": "Motivators",
+        "description": "Encourage participation, community life, and commitment among those taking part in activities."
+      },
+      {
+        "title": "Support team",
+        "description": "Help with the practical tasks needed to prepare and carry out the center's activities."
+      }
     ]
   },
   "workAreas": {
     "heroTitle": "Work Areas",
     "heroDescription": "The different fronts on which we serve our community",
     "areas": [
-      { "title": "Christian Education", "description": "To foster the spiritual growth of each participant through Christian disciplines—such as Bible study, prayer, and journaling—so that, out of a rich and deep relationship with God, a desire may flow to transform their family, church, and community." },
-      { "title": "Education for Peace", "description": "To foster sustainable processes of integral peace through trauma healing and conflict transformation that balance justice, mercy, and dignity." },
-      { "title": "Environmental Education", "description": "To create educational spaces that integrate people with the natural environment, promoting a deep commitment to environmental care and fostering the healing of the relationship with God's creation." },
-      { "title": "Health and Safety", "description": "To create safe spaces that foster integral health: body, mind, spirit, and social well-being of participants and the pedagogical team." },
-      { "title": "Training", "description": "To train the pedagogical team in all fundamental areas of Shalom Center so that, through their personal growth and care, they have the necessary tools to build a safe space for transformation and integral development with participants and groups." },
-      { "title": "International Delegations and Internships", "description": "To create a network that promotes God's Shalom through encounters and international cultural exchange programs to facilitate personal, community, and structural healing of relationships and the exchange of experiences and new learnings." },
-      { "title": "Art and Creativity", "description": "To promote artistic expression and creativity as means of communicating the message of God's Shalom and fostering a sense of community and belonging." },
-      { "title": "Administration and Organization", "description": "To instaurate and maintain a reliable, transparent, and well-organized institution that serves our church and community at large, providing clear and trustworthy information and contributing to decision-making, team valuation, and future projection." }
+      {
+        "title": "Christian Education",
+        "description": "Support spiritual growth through Bible study, prayer, and journaling, encouraging a deep relationship with God that inspires transformation in family, church, and community."
+      },
+      {
+        "title": "Education for Peace",
+        "description": "Promote sustainable, holistic peace through trauma healing and conflict transformation, integrating justice, mercy, and dignity."
+      },
+      {
+        "title": "Environmental Education",
+        "description": "To create educational spaces that integrate people with the natural environment, promoting a deep commitment to environmental care and fostering the healing of the relationship with God's creation."
+      },
+      {
+        "title": "Health and Safety",
+        "description": "To create safe spaces that foster integral health: body, mind, spirit, and social well-being of participants and the pedagogical team."
+      },
+      {
+        "title": "Training",
+        "description": "To train the pedagogical team in all fundamental areas of Shalom Center so that, through their personal growth and care, they have the necessary tools to build a safe space for transformation and integral development with participants and groups."
+      },
+      {
+        "title": "International Delegations and Internships",
+        "description": "To create a network that promotes God's Shalom through encounters and international cultural exchange programs to facilitate personal, community, and structural healing of relationships and the exchange of experiences and new learnings."
+      },
+      {
+        "title": "Art and Creativity",
+        "description": "Share the center's identity through church, national, and international social media. Create promotional, teaching, and audiovisual materials and organize activities that promote peace through art."
+      },
+      {
+        "title": "Administration and Organization",
+        "description": "Maintain a reliable, transparent, and organized institution that serves the church and wider community, provides clear information, supports decisions, values the team, and plans for the future."
+      }
     ]
   },
   "stats": {

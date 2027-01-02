@@ -4,26 +4,31 @@ type Props = {
   title: string;
   description?: string;
   image: string;
+  imageAlt?: string;
+  imageClassName?: string;
 };
 
-export default function PageHero({ title, description, image }: Props) {
+export default function PageHero({
+  title,
+  description,
+  image,
+  imageAlt = '',
+  imageClassName = 'object-cover',
+}: Props) {
   return (
-    <section className="relative h-[60vh] min-h-[400px] overflow-hidden">
+    <section className="relative isolate h-[60vh] min-h-[400px] overflow-hidden bg-neutral-900">
       <Image
         src={image}
-        alt=""
+        alt={imageAlt}
         fill
+        sizes="100vw"
         priority
-        className="object-cover -z-10"
+        className={`${imageClassName} -z-10`}
       />
       <div className="absolute inset-0 bg-black/60 -z-10" />
-      <div className="relative z-10 flex flex-col items-center justify-center h-full text-white text-center px-6">
-        <h1 className="text-4xl md:text-6xl font-bold mb-6">{title}</h1>
-        {description && (
-          <p className="max-w-2xl text-lg md:text-xl text-gray-200">
-            {description}
-          </p>
-        )}
+      <div className="relative z-10 flex h-full flex-col items-center justify-center px-6 text-center text-white">
+        <h1 className="mb-6 text-4xl font-bold md:text-6xl">{title}</h1>
+        {description && <p className="max-w-2xl text-lg text-gray-200 md:text-xl">{description}</p>}
       </div>
     </section>
   );
