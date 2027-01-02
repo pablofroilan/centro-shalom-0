@@ -39,7 +39,10 @@
     "description": "We are a community of faith committed to love, compassion, and service to others. Our mission is to share the message of hope and redemption through Jesus Christ, promoting Christian values and supporting our local and international community."
   },
   "timeline": {
-    "title": "Important Dates"
+    "title": "Important Dates",
+    "upcoming": "Upcoming activities",
+    "archive": "Archived activities",
+    "empty": "There are no upcoming activities published at this time."
   },
   "historyTimeline": {
     "title": "Historical Milestones",
