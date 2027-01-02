@@ -39,7 +39,10 @@
     "description": "Somos una comunidad de fe comprometida con el amor, la compasión y el servicio a los demás. Nuestra misión es compartir el mensaje de esperanza y redención a través de Jesucristo, promoviendo valores cristianos y apoyando a nuestra comunidad local e internacional."
   },
   "timeline": {
-    "title": "Fechas Importantes"
+    "title": "Fechas Importantes",
+    "upcoming": "Próximas actividades",
+    "archive": "Actividades archivadas",
+    "empty": "Por ahora no hay próximas actividades publicadas."
   },
   "historyTimeline": {
     "title": "Hitos Históricos",
