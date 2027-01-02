@@ -228,10 +228,31 @@
     }
   },
   "team": {
-    "heroTitle": "Our Team",
-    "heroDescription": "The people behind Shalom Center",
-    "empty": "We look forward to sharing information about our team soon.",
-    "members": []
+    "heroTitle": "Our team",
+    "heroDescription": "A community serving encounter and transformation",
+    "photoAlt": "The Shalom Center team",
+    "memberCount": "{count, plural, one {# team member} other {# team members}}",
+    "introTitle": "A shared commitment",
+    "intro": "The Shalom Center team supports experiences of learning, community life, and spiritual growth. Its members work together in different roles to create spaces for encounter, care, and learning in service of the community.",
+    "rolesTitle": "Our roles",
+    "roles": [
+      {
+        "title": "Director",
+        "description": "Coordinates the center's work and supports the team in developing its activities."
+      },
+      {
+        "title": "Facilitators",
+        "description": "Guide learning experiences and support the participation of groups."
+      },
+      {
+        "title": "Motivators",
+        "description": "Encourage participation, community life, and commitment among those taking part in activities."
+      },
+      {
+        "title": "Support team",
+        "description": "Help with the practical tasks needed to prepare and carry out the center's activities."
+      }
+    ]
   },
   "workAreas": {
     "heroTitle": "Work Areas",
