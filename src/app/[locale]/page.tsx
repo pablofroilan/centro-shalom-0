@@ -2,7 +2,7 @@ import InstagramFeed from '@/components/layout/InstagramFeed';
 import HeroVideo from '@/components/layout/HeroVideo';
 import Stats from '@/components/layout/Stats';
 import TimelineSection from '@/components/layout/TimelineSection';
-import { setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { createPageMetadata } from '@/lib/seo';
 
 type Props = {
