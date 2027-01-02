@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Centro Shalom
 
-## Getting Started
+Sitio institucional bilingüe del Centro Shalom. Presenta su historia, visión, misión, equipo, áreas de trabajo, programas y calendario de actividades. Integra publicaciones de Instagram y se despliega en Vercel.
 
-First, run the development server bro:
+## Inicio rápido
+
+1. Instala Node.js compatible con Next.js 16 (20.9 o superior) y npm.
+2. Clona el repositorio y entra en su directorio.
+3. Ejecuta `npm ci` para instalar las versiones del archivo de bloqueo.
+4. Ejecuta `npm run dev` y abre [la versión local](http://localhost:3000).
+5. Prueba las rutas `/es` y `/en`. Sin credenciales de Instagram se utilizan datos de ejemplo.
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Comprobaciones
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run lint
+npx tsc --noEmit
+npm test
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+`npm test` ejecuta la compilación de Next.js. Actualmente no hay una suite de pruebas unitarias declarada en los scripts. El hook de Husky ejecuta `npm test` antes de cada commit cuando está instalado.
 
-## Learn More
+## Guía del proyecto
 
-To learn more about Next.js, take a look at the following resources:
+- [Arquitectura y rutas](docs/arquitectura.md)
+- [Edición de contenido y calendario](docs/contenido.md)
+- [Traducciones y accesibilidad](docs/idiomas.md)
+- [Instagram, variables y despliegue](docs/operacion.md)
+- [Verificación y entrega](docs/verificacion.md)
+- [Traspaso y tareas pendientes](docs/traspaso.md)
+- [Instrucciones para agentes de IA](AGENTS.md)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Convenciones
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+El idioma principal es español. Las rutas conservan el mismo segmento en ambos idiomas y se diferencian por `/es` o `/en`. Toda modificación visible debe revisarse en ambos idiomas. Los secretos se configuran fuera del repositorio. Consulta la guía de operación antes de modificar la integración de Instagram o la configuración de Vercel.
