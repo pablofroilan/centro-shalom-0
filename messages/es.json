@@ -42,7 +42,8 @@
     "title": "Fechas Importantes"
   },
   "historyTimeline": {
-    "title": "Hitos Históricos"
+    "title": "Hitos Históricos",
+    "count": "{count, plural, one {# hito} other {# hitos}}"
   },
   "languageSwitcher": {
     "label": "Cambiar idioma",
@@ -89,10 +90,10 @@
   "historia": {
     "heroTitle": "Historia del Centro Shalom",
     "heroDescription": "Un recorrido por los orígenes y el crecimiento de nuestra comunidad",
+    "introTitle": "Los orígenes",
     "body": [
-      "Todo comenzó hace más de dos décadas, cuando un pequeño grupo de personas decidió abrir un espacio de encuentro, formación y sanidad para quienes atravesaban momentos difíciles. Lo que empezó como reuniones informales en una casa, pronto se convirtió en una comunidad con vocación de servicio.",
-      "Con el paso de los años, el Centro Shalom fue ampliando su alcance: primero con talleres de formación, luego con retiros y campamentos, y finalmente consolidando los programas que hoy forman el corazón de nuestro trabajo. Cada etapa estuvo marcada por el mismo propósito: acompañar a las personas en su crecimiento espiritual, emocional y comunitario.",
-      "Hoy, el Centro Shalom sigue creciendo gracias al compromiso de un equipo dedicado y al apoyo de una comunidad que cree en el valor de la formación, la sanidad y el servicio a los demás."
+      "El proyecto del Centro Shalom tomó forma en 2000, cuando el obispo Ulises Muñoz y la hermana Elena Huegel presentaron la propuesta inicial al pastor David Vargas de Ministerios Globales. Ese año comenzó el diálogo con el Directorio Nacional de la Iglesia Pentecostal de Chile. En febrero de 2001, el proyecto se presentó a la Asamblea Nacional de Pastores.",
+      "En 2001, el comité de inicio visitó distintos terrenos y eligió el de Vilches Alto. Ese mismo año, la Región de Ohio de la Iglesia Cristiana (Discípulos de Cristo) entregó una ofrenda para la compra del terreno. Los hitos que siguen recorren el desarrollo del centro a lo largo de los años."
     ]
   },
   "vision": {
